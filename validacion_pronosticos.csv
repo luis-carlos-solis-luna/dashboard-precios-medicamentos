@@ -1,0 +1,1561 @@
+﻿periodo,id_producto,producto,categoria,subcategoria,zona,unidades_observadas,pred_ingenuo_estacional,pred_gradient_boosting
+2025-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,184,231.00,209.49
+2025-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,215,255.00,238.03
+2025-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,138,158.00,139.26
+2025-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,98,77.00,93.38
+2025-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,125,105.00,120.09
+2025-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,176,134.00,141.73
+2025-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,200,217.00,206.02
+2025-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,144,107.00,122.32
+2025-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,73,114.00,108.60
+2025-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,107,135.00,124.24
+2025-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,117,94.00,115.54
+2025-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,141,180.00,158.63
+2025-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,92,122.00,109.45
+2025-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,99,87.00,78.52
+2025-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,79,62.00,85.15
+2025-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,56,77.00,67.06
+2025-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,97,98.00,93.94
+2025-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,74,73.00,59.95
+2025-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,42,29.00,37.41
+2025-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,64,41.00,49.29
+2025-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,67,68.00,65.93
+2025-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,60,97.00,86.24
+2025-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,55,65.00,56.78
+2025-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,62,40.00,37.47
+2025-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,34,42.00,41.67
+2025-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,70,58.00,52.11
+2025-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,46,86.00,75.23
+2025-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,39,56.00,45.45
+2025-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,47,17.00,31.65
+2025-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,25,32.00,40.75
+2025-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,58,46.00,50.82
+2025-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,58,100.00,84.06
+2025-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,51,39.00,37.40
+2025-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,46,46.00,33.37
+2025-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,33,25.00,37.69
+2025-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,45,89.00,71.18
+2025-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,53,46.00,61.20
+2025-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,65,35.00,37.28
+2025-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,40,37.00,31.10
+2025-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,37,55.00,38.23
+2025-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,69,67.00,53.98
+2025-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,62,56.00,60.23
+2025-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,32,40.00,36.29
+2025-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,32,31.00,29.59
+2025-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,53,32.00,33.99
+2025-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,187,174.00,144.55
+2025-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,219,180.00,172.24
+2025-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,154,136.00,132.17
+2025-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,81,146.00,113.63
+2025-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,147,128.00,121.48
+2025-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,126,120.00,120.67
+2025-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,146,154.00,156.47
+2025-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,81,79.00,90.23
+2025-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,80,62.00,71.27
+2025-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,60,111.00,95.20
+2025-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,53,52.00,65.14
+2025-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,91,79.00,79.51
+2025-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,65,35.00,45.30
+2025-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,49,61.00,45.07
+2025-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,65,47.00,53.94
+2025-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,85,70.00,78.74
+2025-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,118,168.00,130.95
+2025-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,59,58.00,72.81
+2025-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,33,80.00,60.07
+2025-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,67,61.00,68.98
+2025-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,77,84.00,66.99
+2025-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,66,107.00,90.34
+2025-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,52,67.00,55.10
+2025-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,55,35.00,44.49
+2025-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,64,54.00,53.45
+2025-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,63,77.00,68.49
+2025-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,74,114.00,88.88
+2025-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,50,43.00,51.34
+2025-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,17,52.00,41.76
+2025-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,73,52.00,55.09
+2025-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,87,96.00,91.08
+2025-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,114,112.00,131.59
+2025-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,78,89.00,79.21
+2025-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,49,42.00,54.40
+2025-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,76,63.00,68.67
+2025-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,90,70.00,75.80
+2025-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,88,85.00,90.94
+2025-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,50,57.00,66.34
+2025-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,48,51.00,53.95
+2025-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,57,56.00,61.65
+2025-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,75,54.00,65.70
+2025-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,70,89.00,85.19
+2025-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,45,67.00,60.15
+2025-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,35,50.00,41.69
+2025-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,63,35.00,47.42
+2025-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,84,73.00,71.17
+2025-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,110,104.00,92.34
+2025-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,60,81.00,66.29
+2025-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,39,47.00,46.40
+2025-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,56,51.00,58.94
+2025-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,51,56.00,55.19
+2025-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,76,87.00,78.50
+2025-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,60,61.00,50.94
+2025-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,52,41.00,36.28
+2025-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,53,39.00,44.87
+2025-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,51,71.00,67.00
+2025-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,99,76.00,82.73
+2025-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,88,75.00,60.61
+2025-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,65,50.00,52.83
+2025-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,65,71.00,57.34
+2025-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,58,78.00,65.85
+2025-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,116,64.00,73.68
+2025-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,36,65.00,50.75
+2025-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,44,29.00,42.37
+2025-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,72,81.00,57.87
+2025-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,47,67.00,66.03
+2025-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,56,41.00,57.59
+2025-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,52,60.00,46.47
+2025-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,23,30.00,39.91
+2025-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,46,42.00,40.24
+2025-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,152,156.00,150.85
+2025-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,236,210.00,193.35
+2025-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,145,134.00,128.29
+2025-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,99,104.00,90.57
+2025-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,122,129.00,140.65
+2025-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,209,201.00,185.20
+2025-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,258,237.00,228.45
+2025-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,140,149.00,151.62
+2025-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,81,130.00,110.86
+2025-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,143,137.00,135.21
+2025-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,175,185.00,166.71
+2025-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,259,241.00,212.88
+2025-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,155,129.00,122.07
+2025-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,123,80.00,93.16
+2025-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,114,112.00,126.09
+2025-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,236,259.00,252.01
+2025-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,315,289.00,283.84
+2025-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,152,210.00,198.14
+2025-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,167,99.00,120.12
+2025-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,193,187.00,176.88
+2025-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,259,217.00,208.70
+2025-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,282,373.00,371.52
+2025-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,211,201.00,182.29
+2025-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,158,139.00,138.70
+2025-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,191,182.00,161.27
+2025-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,176,225.00,221.24
+2025-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,199,225.00,236.09
+2025-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,189,129.00,130.98
+2025-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,129,121.00,114.87
+2025-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,138,149.00,147.77
+2025-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,132,82.00,80.79
+2025-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,135,77.00,96.54
+2025-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,59,91.00,78.36
+2025-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,91,51.00,53.36
+2025-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,66,105.00,84.93
+2025-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,95,65.00,75.46
+2025-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,121,129.00,119.48
+2025-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,85,71.00,69.48
+2025-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,56,63.00,59.95
+2025-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,64,69.00,67.84
+2025-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,85,65.00,64.86
+2025-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,88,95.00,92.64
+2025-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,62,62.00,61.05
+2025-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,43,44.00,46.81
+2025-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,84,46.00,53.93
+2025-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,72,68.00,65.00
+2025-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,53,80.00,85.71
+2025-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,58,61.00,57.11
+2025-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,61,46.00,45.00
+2025-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,51,62.00,57.01
+2025-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,73,79.00,73.65
+2025-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,104,77.00,79.48
+2025-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,56,56.00,54.83
+2025-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,36,29.00,42.36
+2025-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,58,29.00,46.96
+2025-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,44,64.00,61.90
+2025-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,79,87.00,83.98
+2025-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,47,34.00,46.56
+2025-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,41,9.00,40.50
+2025-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,61,64.00,54.95
+2025-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,171,173.00,159.50
+2025-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,203,228.00,224.03
+2025-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,146,113.00,129.59
+2025-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,101,108.00,112.89
+2025-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,143,149.00,150.31
+2025-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,109,144.00,133.40
+2025-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,154,161.00,170.91
+2025-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,110,102.00,99.09
+2025-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,60,104.00,92.28
+2025-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,102,116.00,113.81
+2025-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,62,79.00,74.00
+2025-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,115,139.00,100.61
+2025-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,58,81.00,61.45
+2025-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,34,61.00,50.43
+2025-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,48,38.00,54.37
+2025-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,90,87.00,79.86
+2025-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,101,112.00,119.58
+2025-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,63,61.00,76.17
+2025-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,59,29.00,56.20
+2025-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,48,95.00,78.52
+2025-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,64,86.00,73.41
+2025-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,76,109.00,97.74
+2025-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,71,80.00,63.44
+2025-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,52,51.00,53.24
+2025-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,39,65.00,61.27
+2025-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,66,97.00,74.61
+2025-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,106,107.00,93.96
+2025-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,76,64.00,57.95
+2025-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,41,56.00,49.30
+2025-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,66,51.00,61.13
+2025-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,104,86.00,90.84
+2025-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,109,146.00,141.21
+2025-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,92,79.00,78.38
+2025-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,71,63.00,62.80
+2025-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,92,85.00,77.81
+2025-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,68,83.00,81.01
+2025-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,101,97.00,98.71
+2025-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,95,60.00,70.18
+2025-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,39,51.00,56.40
+2025-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,57,91.00,71.68
+2025-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,109,67.00,70.32
+2025-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,76,82.00,85.83
+2025-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,61,61.00,62.60
+2025-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,75,58.00,49.13
+2025-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,48,73.00,61.02
+2025-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,72,69.00,79.72
+2025-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,119,125.00,103.75
+2025-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,67,67.00,73.21
+2025-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,72,43.00,50.98
+2025-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,69,62.00,65.33
+2025-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,56,55.00,62.81
+2025-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,98,59.00,78.60
+2025-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,55,66.00,56.20
+2025-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,24,41.00,42.35
+2025-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,78,47.00,54.42
+2025-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,95,126.00,91.89
+2025-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,93,100.00,97.05
+2025-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,76,46.00,64.83
+2025-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,50,53.00,52.65
+2025-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,66,63.00,60.24
+2025-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,66,63.00,69.50
+2025-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,81,77.00,82.22
+2025-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,55,54.00,54.37
+2025-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,35,43.00,44.77
+2025-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,67,68.00,57.32
+2025-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,46,64.00,68.30
+2025-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,64,68.00,74.03
+2025-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,59,35.00,48.79
+2025-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,22,50.00,42.61
+2025-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,41,72.00,56.33
+2025-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,201,218.00,187.41
+2025-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,217,188.00,222.84
+2025-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,152,125.00,136.89
+2025-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,103,134.00,113.04
+2025-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,157,127.00,147.61
+2025-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,114,170.00,183.91
+2025-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,230,257.00,235.03
+2025-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,189,146.00,147.11
+2025-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,111,109.00,112.28
+2025-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,168,149.00,147.11
+2025-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,219,163.00,177.24
+2025-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,286,185.00,238.55
+2025-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,128,150.00,148.12
+2025-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,127,94.00,102.72
+2025-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,164,138.00,137.34
+2025-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,836,657.00,656.57
+2025-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,797,833.00,774.95
+2025-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,505,355.00,362.81
+2025-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,359,390.00,395.67
+2025-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,450,338.00,329.78
+2025-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,670,556.00,586.94
+2025-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,652,720.00,717.34
+2025-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,529,389.00,407.82
+2025-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,445,384.00,393.79
+2025-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,345,287.00,311.14
+2025-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,475,580.00,556.82
+2025-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,583,608.00,618.22
+2025-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,391,340.00,341.22
+2025-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,290,337.00,310.30
+2025-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,286,316.00,326.06
+2025-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,291,260.00,265.46
+2025-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,390,300.00,310.16
+2025-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,176,162.00,168.95
+2025-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,157,153.00,150.89
+2025-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,142,160.00,161.84
+2025-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,269,307.00,279.77
+2025-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,281,243.00,253.45
+2025-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,161,131.00,150.95
+2025-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,188,148.00,148.23
+2025-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,127,152.00,153.68
+2025-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,245,212.00,208.47
+2025-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,282,217.00,227.29
+2025-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,124,156.00,152.47
+2025-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,147,100.00,103.34
+2025-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,116,128.00,125.67
+2025-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,218,250.00,223.40
+2025-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,219,192.00,208.32
+2025-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,173,161.00,147.04
+2025-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,134,117.00,108.28
+2025-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,125,117.00,113.28
+2025-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,251,205.00,207.20
+2025-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,292,201.00,214.42
+2025-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,154,122.00,129.08
+2025-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,127,104.00,101.59
+2025-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,132,87.00,96.07
+2025-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,181,171.00,170.59
+2025-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,182,219.00,226.46
+2025-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,133,104.00,104.42
+2025-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,133,107.00,97.90
+2025-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,119,128.00,117.02
+2025-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,176,185.00,186.70
+2025-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,246,267.00,246.63
+2025-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,159,214.00,185.70
+2025-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,120,108.00,121.59
+2025-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,167,163.00,153.60
+2025-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,200,206.00,179.41
+2025-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,214,252.00,225.59
+2025-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,114,197.00,161.49
+2025-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,93,119.00,111.49
+2025-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,110,203.00,156.55
+2025-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,108,80.00,82.21
+2025-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,128,89.00,101.13
+2025-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,89,91.00,71.41
+2025-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,86,65.00,57.28
+2025-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,60,68.00,66.12
+2025-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,96,98.00,94.71
+2025-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,169,119.00,125.30
+2025-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,99,80.00,86.41
+2025-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,74,72.00,67.99
+2025-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,99,84.00,82.29
+2025-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,88,111.00,89.12
+2025-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,120,104.00,102.58
+2025-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,62,62.00,67.15
+2025-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,68,62.00,62.94
+2025-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,68,74.00,69.10
+2025-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,72,53.00,76.68
+2025-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,129,113.00,101.22
+2025-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,98,58.00,66.39
+2025-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,74,34.00,50.79
+2025-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,63,50.00,65.85
+2025-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,120,86.00,86.54
+2025-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,109,122.00,135.34
+2025-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,62,81.00,76.55
+2025-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,81,69.00,65.45
+2025-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,86,51.00,76.09
+2025-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,78,109.00,90.67
+2025-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,152,102.00,100.23
+2025-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,77,65.00,76.66
+2025-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,42,64.00,64.62
+2025-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,73,56.00,73.38
+2025-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,84,53.00,70.36
+2025-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,67,119.00,107.80
+2025-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,65,52.00,66.47
+2025-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,38,55.00,52.18
+2025-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,81,69.00,64.19
+2025-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,57,122.00,99.03
+2025-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,144,92.00,104.41
+2025-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,44,97.00,80.13
+2025-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,29,24.00,52.61
+2025-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,68,74.00,70.06
+2025-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,65,87.00,69.56
+2025-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,102,65.00,85.89
+2025-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,90,50.00,61.85
+2025-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,44,54.00,49.31
+2025-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,88,74.00,62.90
+2025-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,82,89.00,81.99
+2025-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,97,111.00,102.69
+2025-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,57,79.00,71.21
+2025-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,45,70.00,60.42
+2025-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,51,43.00,60.71
+2025-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,89,69.00,70.50
+2025-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,69,65.00,85.58
+2025-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,65,57.00,58.61
+2025-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,57,31.00,46.32
+2025-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,47,56.00,61.58
+2025-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,65,74.00,75.18
+2025-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,79,80.00,81.51
+2025-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,37,61.00,56.70
+2025-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,37,24.00,44.99
+2025-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,50,51.00,55.69
+2025-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,173,199.00,191.85
+2025-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,268,257.00,246.95
+2025-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,179,157.00,154.80
+2025-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,128,90.00,112.14
+2025-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,156,174.00,151.56
+2025-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,203,186.00,185.83
+2025-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,223,237.00,241.54
+2025-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,171,145.00,145.71
+2025-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,119,109.00,114.42
+2025-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,146,152.00,147.56
+2025-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,208,206.00,189.31
+2025-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,230,200.00,245.05
+2025-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,135,164.00,150.89
+2025-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,116,146.00,127.60
+2025-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,177,185.00,159.82
+2025-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,980,962.00,926.65
+2025-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,960,1147.00,1007.04
+2025-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,658,637.00,623.14
+2025-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,518,529.00,493.46
+2025-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,483,544.00,564.78
+2025-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,828,919.00,857.37
+2025-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,1037,973.00,986.60
+2025-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,586,605.00,570.00
+2025-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,458,467.00,496.99
+2025-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,476,479.00,492.71
+2025-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,694,760.00,781.03
+2025-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,839,845.00,877.60
+2025-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,436,475.00,485.81
+2025-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,390,438.00,408.71
+2025-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,378,382.00,395.70
+2025-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,294,338.00,324.32
+2025-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,328,406.00,390.17
+2025-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,229,207.00,206.33
+2025-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,219,225.00,211.57
+2025-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,144,276.00,280.42
+2025-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,304,324.00,317.68
+2025-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,358,312.00,345.75
+2025-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,183,254.00,229.10
+2025-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,153,217.00,195.88
+2025-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,96,159.00,167.75
+2025-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,259,242.00,229.47
+2025-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,332,330.00,284.51
+2025-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,201,159.00,163.95
+2025-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,171,161.00,147.27
+2025-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,174,198.00,170.24
+2025-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,300,298.00,264.70
+2025-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,323,307.00,282.80
+2025-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,172,127.00,143.32
+2025-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,170,148.00,137.45
+2025-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,152,107.00,114.89
+2025-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,246,259.00,246.31
+2025-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,265,347.00,310.23
+2025-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,183,233.00,192.88
+2025-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,147,122.00,124.41
+2025-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,148,133.00,133.12
+2025-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,225,247.00,222.26
+2025-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,296,389.00,344.80
+2025-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,155,156.00,147.04
+2025-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,130,129.00,124.17
+2025-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,118,96.00,116.34
+2025-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,216,250.00,226.07
+2025-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,301,261.00,264.97
+2025-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,203,180.00,178.70
+2025-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,136,158.00,150.60
+2025-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,199,189.00,174.84
+2025-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,206,197.00,180.60
+2025-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,247,252.00,241.22
+2025-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,175,145.00,148.57
+2025-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,84,160.00,140.17
+2025-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,181,128.00,143.92
+2025-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,97,94.00,94.27
+2025-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,133,144.00,122.18
+2025-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,56,80.00,75.44
+2025-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,58,70.00,63.90
+2025-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,99,97.00,79.33
+2025-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,132,131.00,114.42
+2025-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,184,165.00,154.70
+2025-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,83,125.00,105.44
+2025-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,55,61.00,69.40
+2025-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,83,62.00,84.46
+2025-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,130,73.00,84.06
+2025-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,109,110.00,107.93
+2025-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,78,67.00,73.44
+2025-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,75,70.00,68.47
+2025-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,102,97.00,79.19
+2025-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,121,96.00,84.06
+2025-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,178,123.00,110.87
+2025-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,61,82.00,75.21
+2025-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,58,55.00,56.02
+2025-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,109,66.00,72.29
+2025-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,139,91.00,96.49
+2025-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,117,141.00,150.65
+2025-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,65,96.00,84.94
+2025-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,74,80.00,71.27
+2025-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,110,130.00,105.34
+2025-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,95,86.00,86.96
+2025-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,84,116.00,106.61
+2025-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,83,68.00,82.34
+2025-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,82,75.00,69.42
+2025-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,90,77.00,80.59
+2025-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,60,42.00,68.71
+2025-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,111,134.00,118.73
+2025-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,90,84.00,71.49
+2025-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,59,47.00,54.46
+2025-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,64,55.00,65.67
+2025-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,111,117.00,100.74
+2025-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,119,143.00,123.12
+2025-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,74,94.00,87.96
+2025-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,37,79.00,66.70
+2025-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,58,69.00,74.25
+2025-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,73,82.00,74.77
+2025-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,120,109.00,98.88
+2025-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,61,97.00,76.67
+2025-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,58,83.00,64.55
+2025-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,54,50.00,61.90
+2025-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,63,124.00,97.76
+2025-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,99,147.00,132.48
+2025-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,70,89.00,77.00
+2025-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,61,70.00,63.50
+2025-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,61,74.00,71.35
+2025-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,86,61.00,72.99
+2025-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,117,91.00,96.51
+2025-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,71,52.00,60.51
+2025-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,56,62.00,55.42
+2025-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,79,81.00,70.73
+2025-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,85,86.00,76.48
+2025-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,101,80.00,87.53
+2025-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,43,77.00,64.41
+2025-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,29,41.00,47.83
+2025-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,64,80.00,65.55
+2025-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,240,236.00,218.48
+2025-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,338,345.00,326.28
+2025-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,153,177.00,162.80
+2025-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,156,156.00,144.39
+2025-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,177,193.00,169.02
+2025-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,151,156.00,182.66
+2025-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,199,271.00,237.92
+2025-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,145,173.00,148.53
+2025-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,116,83.00,107.02
+2025-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,154,142.00,147.75
+2025-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,225,222.00,212.41
+2025-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,331,279.00,265.40
+2025-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,203,164.00,154.45
+2025-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,120,176.00,147.16
+2025-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,243,165.00,157.50
+2026-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,813,889.00,876.91
+2026-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,1077,1006.00,932.18
+2026-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,648,499.00,533.43
+2026-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,477,470.00,462.13
+2026-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,511,490.00,490.98
+2026-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,885,762.00,765.67
+2026-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,981,860.00,922.09
+2026-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,537,521.00,517.78
+2026-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,481,492.00,456.24
+2026-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,379,379.00,437.82
+2026-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,649,635.00,648.08
+2026-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,795,700.00,736.31
+2026-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,378,472.00,465.31
+2026-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,417,295.00,342.89
+2026-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,412,323.00,332.60
+2026-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,375,339.00,304.11
+2026-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,387,345.00,343.72
+2026-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,172,241.00,209.04
+2026-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,253,167.00,158.06
+2026-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,163,143.00,158.90
+2026-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,285,356.00,305.52
+2026-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,293,318.00,317.94
+2026-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,217,180.00,166.42
+2026-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,179,150.00,163.52
+2026-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,131,186.00,162.15
+2026-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,303,275.00,234.97
+2026-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,348,260.00,254.54
+2026-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,162,200.00,150.01
+2026-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,136,114.00,122.39
+2026-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,148,136.00,146.16
+2026-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,258,193.00,207.09
+2026-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,289,279.00,268.02
+2026-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,205,162.00,136.24
+2026-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,101,150.00,125.54
+2026-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,155,82.00,104.38
+2026-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,264,242.00,216.70
+2026-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,314,263.00,247.99
+2026-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,168,110.00,135.00
+2026-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,87,139.00,119.65
+2026-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,124,114.00,116.71
+2026-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,181,166.00,184.37
+2026-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,263,244.00,243.24
+2026-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,139,135.00,132.97
+2026-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,171,109.00,102.21
+2026-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,117,107.00,102.24
+2026-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,223,202.00,208.98
+2026-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,245,220.00,238.08
+2026-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,177,211.00,171.68
+2026-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,156,114.00,135.36
+2026-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,194,197.00,165.61
+2026-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,226,160.00,174.45
+2026-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,263,229.00,231.34
+2026-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,212,143.00,144.34
+2026-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,130,176.00,133.05
+2026-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,140,142.00,142.46
+2026-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,109,84.00,87.41
+2026-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,108,123.00,117.01
+2026-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,70,64.00,70.52
+2026-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,95,78.00,64.62
+2026-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,93,75.00,72.65
+2026-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,91,132.00,108.20
+2026-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,140,171.00,157.44
+2026-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,116,74.00,90.29
+2026-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,79,69.00,70.67
+2026-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,77,122.00,98.16
+2026-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,104,109.00,91.48
+2026-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,114,114.00,112.77
+2026-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,95,66.00,74.43
+2026-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,50,65.00,66.52
+2026-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,90,74.00,73.47
+2026-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,109,103.00,83.79
+2026-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,157,114.00,109.02
+2026-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,117,96.00,76.48
+2026-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,80,65.00,56.52
+2026-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,66,87.00,69.37
+2026-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,94,112.00,102.54
+2026-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,140,133.00,150.72
+2026-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,107,93.00,86.59
+2026-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,78,82.00,72.25
+2026-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,103,95.00,93.85
+2026-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,83,109.00,92.87
+2026-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,157,81.00,105.69
+2026-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,75,87.00,81.29
+2026-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,65,90.00,71.37
+2026-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,85,93.00,84.10
+2026-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,95,65.00,72.08
+2026-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,89,154.00,122.66
+2026-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,99,66.00,71.14
+2026-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,61,44.00,52.91
+2026-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,76,78.00,69.59
+2026-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,134,84.00,89.34
+2026-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,119,103.00,111.65
+2026-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,92,80.00,82.72
+2026-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,42,70.00,63.18
+2026-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,59,45.00,72.45
+2026-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,75,66.00,72.08
+2026-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,98,108.00,98.90
+2026-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,79,72.00,68.39
+2026-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,45,25.00,49.86
+2026-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,78,65.00,62.78
+2026-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,98,73.00,83.45
+2026-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,118,110.00,112.30
+2026-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,53,78.00,73.94
+2026-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,73,41.00,55.05
+2026-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,106,79.00,69.99
+2026-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,60,83.00,75.05
+2026-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,115,136.00,108.63
+2026-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,45,59.00,60.27
+2026-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,70,58.00,52.17
+2026-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,58,63.00,66.88
+2026-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,71,88.00,76.62
+2026-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,109,84.00,87.62
+2026-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,57,45.00,56.69
+2026-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,43,48.00,48.52
+2026-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,52,64.00,60.89
+2026-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,191,228.00,216.25
+2026-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,273,271.00,282.06
+2026-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,204,180.00,162.89
+2026-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,130,137.00,130.96
+2026-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,170,166.00,160.26
+2026-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,125,154.00,178.37
+2026-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,255,254.00,240.84
+2026-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,129,145.00,144.10
+2026-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,92,102.00,109.01
+2026-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,139,142.00,146.22
+2026-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,176,273.00,232.04
+2026-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,271,306.00,282.83
+2026-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,201,179.00,156.84
+2026-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,141,146.00,141.00
+2026-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,198,126.00,151.73
+2026-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,791,789.00,768.26
+2026-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,869,881.00,824.36
+2026-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,525,504.00,475.52
+2026-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,436,442.00,436.56
+2026-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,359,416.00,425.44
+2026-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,725,618.00,599.92
+2026-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,882,780.00,826.34
+2026-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,539,422.00,448.71
+2026-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,401,353.00,373.18
+2026-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,249,333.00,336.25
+2026-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,627,538.00,567.35
+2026-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,745,672.00,671.90
+2026-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,411,425.00,439.55
+2026-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,287,291.00,306.70
+2026-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,287,311.00,323.81
+2026-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,324,235.00,249.22
+2026-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,367,343.00,313.71
+2026-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,203,199.00,170.86
+2026-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,154,168.00,139.58
+2026-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,166,149.00,148.88
+2026-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,268,266.00,248.30
+2026-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,258,301.00,296.24
+2026-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,164,148.00,157.70
+2026-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,142,162.00,146.03
+2026-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,111,109.00,126.79
+2026-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,239,131.00,158.13
+2026-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,322,219.00,218.67
+2026-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,112,138.00,131.78
+2026-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,132,135.00,109.40
+2026-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,100,89.00,101.71
+2026-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,219,219.00,203.01
+2026-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,240,208.00,208.48
+2026-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,100,176.00,132.91
+2026-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,90,77.00,88.17
+2026-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,138,160.00,126.85
+2026-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,204,198.00,190.79
+2026-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,206,193.00,206.22
+2026-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,128,161.00,140.75
+2026-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,128,108.00,101.32
+2026-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,69,91.00,106.95
+2026-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,155,169.00,170.05
+2026-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,277,238.00,213.67
+2026-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,167,126.00,111.53
+2026-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,97,99.00,97.92
+2026-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,91,75.00,87.85
+2026-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,182,192.00,191.15
+2026-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,265,240.00,227.16
+2026-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,180,145.00,153.25
+2026-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,129,167.00,135.93
+2026-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,185,199.00,164.98
+2026-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,156,137.00,149.54
+2026-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,231,229.00,220.00
+2026-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,112,121.00,129.35
+2026-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,132,127.00,122.25
+2026-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,129,163.00,136.06
+2026-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,73,99.00,83.05
+2026-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,146,86.00,97.25
+2026-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,69,56.00,65.86
+2026-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,35,60.00,55.54
+2026-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,123,58.00,65.40
+2026-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,102,123.00,101.95
+2026-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,125,142.00,145.33
+2026-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,83,63.00,77.80
+2026-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,63,50.00,61.07
+2026-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,63,72.00,81.08
+2026-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,102,90.00,80.64
+2026-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,115,118.00,108.68
+2026-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,61,67.00,68.37
+2026-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,53,52.00,59.81
+2026-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,92,99.00,73.55
+2026-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,66,56.00,71.76
+2026-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,130,115.00,103.35
+2026-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,54,49.00,62.90
+2026-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,87,29.00,48.26
+2026-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,70,47.00,63.86
+2026-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,121,123.00,99.10
+2026-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,131,108.00,115.80
+2026-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,109,58.00,74.14
+2026-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,62,54.00,62.90
+2026-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,80,79.00,77.90
+2026-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,64,108.00,84.01
+2026-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,104,92.00,102.32
+2026-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,78,79.00,77.09
+2026-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,79,55.00,62.60
+2026-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,70,63.00,71.82
+2026-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,85,55.00,68.61
+2026-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,131,71.00,90.05
+2026-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,85,76.00,66.69
+2026-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,60,57.00,51.43
+2026-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,63,51.00,60.82
+2026-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,83,42.00,75.74
+2026-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,138,107.00,105.05
+2026-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,60,84.00,73.78
+2026-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,68,48.00,54.64
+2026-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,88,90.00,72.49
+2026-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,51,63.00,67.18
+2026-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,124,69.00,86.13
+2026-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,78,64.00,62.24
+2026-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,48,22.00,44.38
+2026-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,36,88.00,63.35
+2026-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,118,83.00,75.47
+2026-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,83,97.00,103.19
+2026-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,82,55.00,63.58
+2026-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,39,37.00,49.35
+2026-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,73,83.00,68.00
+2026-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,55,72.00,66.99
+2026-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,98,94.00,97.70
+2026-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,40,85.00,61.28
+2026-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,42,49.00,47.62
+2026-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,91,45.00,58.03
+2026-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,63,76.00,70.58
+2026-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,87,54.00,75.77
+2026-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,53,29.00,49.47
+2026-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,48,45.00,46.32
+2026-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,60,55.00,54.13
+2026-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,178,209.00,197.86
+2026-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,276,306.00,286.96
+2026-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,167,166.00,156.00
+2026-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,187,115.00,118.02
+2026-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,153,155.00,151.89
+2026-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,178,158.00,170.22
+2026-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,220,264.00,236.62
+2026-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,145,191.00,159.07
+2026-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,105,105.00,108.46
+2026-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,144,136.00,144.05
+2026-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,184,189.00,203.81
+2026-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,262,219.00,243.36
+2026-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,148,117.00,136.31
+2026-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,149,133.00,123.97
+2026-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,184,184.00,154.42
+2026-03-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,287,318.00,284.52
+2026-03-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,305,348.00,379.68
+2026-03-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,237,215.00,220.36
+2026-03-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,177,149.00,155.92
+2026-03-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,195,197.00,202.53
+2026-03-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,241,257.00,234.41
+2026-03-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,340,316.00,316.83
+2026-03-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,213,176.00,173.47
+2026-03-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,165,153.00,160.75
+2026-03-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,151,231.00,221.60
+2026-03-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,168,191.00,205.33
+2026-03-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,213,244.00,250.74
+2026-03-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,180,214.00,211.04
+2026-03-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,160,131.00,127.82
+2026-03-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,177,113.00,161.01
+2026-03-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,109,93.00,88.79
+2026-03-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,146,133.00,129.45
+2026-03-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,59,91.00,80.91
+2026-03-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,48,46.00,57.78
+2026-03-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,68,93.00,80.93
+2026-03-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,69,105.00,96.30
+2026-03-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,182,116.00,112.72
+2026-03-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,48,86.00,75.99
+2026-03-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,55,69.00,65.52
+2026-03-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,68,75.00,69.78
+2026-03-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,93,69.00,71.00
+2026-03-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,96,78.00,84.33
+2026-03-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,54,64.00,62.62
+2026-03-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,62,24.00,49.93
+2026-03-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,74,49.00,54.01
+2026-03-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,44,71.00,70.87
+2026-03-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,100,82.00,83.76
+2026-03-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,51,40.00,57.32
+2026-03-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,39,52.00,47.29
+2026-03-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,60,68.00,62.30
+2026-03-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,64,72.00,69.00
+2026-03-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,119,76.00,78.91
+2026-03-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,39,53.00,59.02
+2026-03-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,48,51.00,48.01
+2026-03-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,49,44.00,52.87
+2026-03-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,73,76.00,67.89
+2026-03-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,107,93.00,87.50
+2026-03-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,70,58.00,53.54
+2026-03-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,39,25.00,45.20
+2026-03-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,65,59.00,49.45
+2026-03-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,201,146.00,149.91
+2026-03-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,189,237.00,213.68
+2026-03-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,200,169.00,141.99
+2026-03-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,99,87.00,103.17
+2026-03-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,110,136.00,142.14
+2026-03-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,151,117.00,133.58
+2026-03-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,147,184.00,188.79
+2026-03-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,129,89.00,105.92
+2026-03-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,63,123.00,105.28
+2026-03-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,166,81.00,102.16
+2026-03-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,55,70.00,75.52
+2026-03-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,96,112.00,94.06
+2026-03-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,76,60.00,59.56
+2026-03-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,40,52.00,48.98
+2026-03-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,47,68.00,58.84
+2026-03-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,116,81.00,83.71
+2026-03-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,130,121.00,123.73
+2026-03-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,94,106.00,78.77
+2026-03-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,81,52.00,56.28
+2026-03-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,41,97.00,76.93
+2026-03-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,67,100.00,75.93
+2026-03-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,120,120.00,101.70
+2026-03-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,49,78.00,65.06
+2026-03-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,72,56.00,54.97
+2026-03-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,104,45.00,60.25
+2026-03-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,72,75.00,71.17
+2026-03-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,113,79.00,84.61
+2026-03-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,64,64.00,57.70
+2026-03-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,50,47.00,46.76
+2026-03-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,67,57.00,60.98
+2026-03-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,115,78.00,89.63
+2026-03-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,117,115.00,116.21
+2026-03-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,72,61.00,74.99
+2026-03-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,43,74.00,63.06
+2026-03-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,113,65.00,75.07
+2026-03-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,83,90.00,84.76
+2026-03-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,127,99.00,100.52
+2026-03-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,82,77.00,74.72
+2026-03-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,47,51.00,59.23
+2026-03-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,72,87.00,70.42
+2026-03-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,49,56.00,69.44
+2026-03-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,94,106.00,88.83
+2026-03-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,38,59.00,63.76
+2026-03-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,58,64.00,51.77
+2026-03-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,52,65.00,58.46
+2026-03-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,82,65.00,77.28
+2026-03-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,148,109.00,101.40
+2026-03-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,39,85.00,67.46
+2026-03-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,58,36.00,51.50
+2026-03-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,79,65.00,66.21
+2026-03-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,78,75.00,63.82
+2026-03-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,82,112.00,90.04
+2026-03-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,74,76.00,58.38
+2026-03-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,38,32.00,40.24
+2026-03-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,35,44.00,51.97
+2026-03-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,63,87.00,70.48
+2026-03-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,102,93.00,92.00
+2026-03-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,53,41.00,58.39
+2026-03-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,34,26.00,45.27
+2026-03-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,66,55.00,59.21
+2026-03-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,78,64.00,64.48
+2026-03-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,65,100.00,87.57
+2026-03-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,89,52.00,54.02
+2026-03-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,55,31.00,40.05
+2026-03-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,50,95.00,64.55
+2026-03-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,46,65.00,65.26
+2026-03-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,75,85.00,75.57
+2026-03-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,43,54.00,49.42
+2026-03-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,52,53.00,40.78
+2026-03-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,58,49.00,48.58
+2026-03-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,163,204.00,175.78
+2026-03-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,267,264.00,237.69
+2026-03-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,143,212.00,158.40
+2026-03-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,110,132.00,112.70
+2026-03-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,156,136.00,153.88
+2026-03-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,169,152.00,174.13
+2026-03-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,252,193.00,229.07
+2026-03-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,123,136.00,146.74
+2026-03-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,77,122.00,108.37
+2026-03-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,106,143.00,141.70
+2026-03-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,191,198.00,184.78
+2026-03-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,215,184.00,222.68
+2026-03-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,166,151.00,147.04
+2026-03-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,82,93.00,109.24
+2026-03-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,176,196.00,154.32
+2026-04-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,189,145.00,155.48
+2026-04-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,275,235.00,234.97
+2026-04-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,223,175.00,155.01
+2026-04-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,101,119.00,123.21
+2026-04-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,156,127.00,133.66
+2026-04-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,256,139.00,146.74
+2026-04-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,199,196.00,203.93
+2026-04-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,170,132.00,127.42
+2026-04-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,104,124.00,118.10
+2026-04-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,93,137.00,133.68
+2026-04-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,118,132.00,141.48
+2026-04-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,155,201.00,193.91
+2026-04-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,147,125.00,122.88
+2026-04-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,88,70.00,83.75
+2026-04-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,74,103.00,105.91
+2026-04-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,87,87.00,72.07
+2026-04-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,97,82.00,83.83
+2026-04-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,59,50.00,50.54
+2026-04-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,37,46.00,43.65
+2026-04-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,26,74.00,61.20
+2026-04-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,61,74.00,67.31
+2026-04-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,75,103.00,90.65
+2026-04-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,82,37.00,47.30
+2026-04-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,34,53.00,44.06
+2026-04-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,44,49.00,46.54
+2026-04-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,81,36.00,48.55
+2026-04-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,66,76.00,69.49
+2026-04-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,36,34.00,41.01
+2026-04-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,28,28.00,31.57
+2026-04-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,46,47.00,43.01
+2026-04-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,55,77.00,60.06
+2026-04-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,55,74.00,68.23
+2026-04-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,54,40.00,40.18
+2026-04-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,30,42.00,32.79
+2026-04-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,52,20.00,37.76
+2026-04-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,45,67.00,53.84
+2026-04-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,80,78.00,69.44
+2026-04-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,27,46.00,42.83
+2026-04-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,21,25.00,31.35
+2026-04-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,51,49.00,38.40
+2026-04-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,33,50.00,48.11
+2026-04-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,65,72.00,68.11
+2026-04-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,26,25.00,33.24
+2026-04-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,35,36.00,31.21
+2026-04-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,50,35.00,33.90
+2026-04-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,113,151.00,143.79
+2026-04-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,219,161.00,172.78
+2026-04-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,112,124.00,123.74
+2026-04-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,121,93.00,97.28
+2026-04-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,95,143.00,128.79
+2026-04-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,138,125.00,128.61
+2026-04-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,186,154.00,163.29
+2026-04-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,108,84.00,92.13
+2026-04-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,77,63.00,78.71
+2026-04-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,110,93.00,96.14
+2026-04-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,66,113.00,72.83
+2026-04-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,83,67.00,78.63
+2026-04-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,54,54.00,52.81
+2026-04-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,38,26.00,39.83
+2026-04-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,61,50.00,53.73
+2026-04-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,94,70.00,75.50
+2026-04-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,95,124.00,109.64
+2026-04-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,60,79.00,67.25
+2026-04-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,53,52.00,53.71
+2026-04-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,87,79.00,66.98
+2026-04-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,93,67.00,66.19
+2026-04-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,92,94.00,86.65
+2026-04-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,47,76.00,58.63
+2026-04-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,53,56.00,51.26
+2026-04-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,63,62.00,57.60
+2026-04-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,69,79.00,66.88
+2026-04-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,124,131.00,87.25
+2026-04-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,59,30.00,51.62
+2026-04-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,63,45.00,43.97
+2026-04-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,65,77.00,58.02
+2026-04-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,98,58.00,75.04
+2026-04-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,134,106.00,104.10
+2026-04-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,94,38.00,60.25
+2026-04-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,31,52.00,55.14
+2026-04-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,79,54.00,63.35
+2026-04-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,64,72.00,73.82
+2026-04-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,101,92.00,92.12
+2026-04-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,82,54.00,62.86
+2026-04-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,34,65.00,57.08
+2026-04-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,62,44.00,59.91
+2026-04-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,66,55.00,63.02
+2026-04-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,68,94.00,82.96
+2026-04-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,64,67.00,58.47
+2026-04-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,45,27.00,44.14
+2026-04-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,64,67.00,55.37
+2026-04-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,85,61.00,70.85
+2026-04-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,138,100.00,90.72
+2026-04-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,74,67.00,63.02
+2026-04-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,51,46.00,47.81
+2026-04-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,101,69.00,60.18
+2026-04-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,71,46.00,56.58
+2026-04-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,87,57.00,68.10
+2026-04-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,38,50.00,50.59
+2026-04-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,61,36.00,35.67
+2026-04-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,60,31.00,44.80
+2026-04-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,78,67.00,66.61
+2026-04-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,92,71.00,78.63
+2026-04-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,54,62.00,57.09
+2026-04-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,30,29.00,43.46
+2026-04-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,35,42.00,52.93
+2026-04-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,59,48.00,58.26
+2026-04-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,87,85.00,77.18
+2026-04-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,23,40.00,49.25
+2026-04-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,47,35.00,36.28
+2026-04-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,66,51.00,50.62
+2026-04-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,56,60.00,57.23
+2026-04-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,48,67.00,66.91
+2026-04-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,66,55.00,46.31
+2026-04-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,40,45.00,36.82
+2026-04-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,39,44.00,42.68
+2026-04-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,156,172.00,163.36
+2026-04-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,258,202.00,213.17
+2026-04-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,141,124.00,133.90
+2026-04-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,97,97.00,103.27
+2026-04-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,114,132.00,134.57
+2026-04-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,221,157.00,172.75
+2026-04-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,208,221.00,227.52
+2026-04-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,141,144.00,144.02
+2026-04-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,132,124.00,107.46
+2026-04-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,124,150.00,143.87
+2026-04-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,199,122.00,141.75
+2026-04-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,170,205.00,205.70
+2026-04-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,121,143.00,130.84
+2026-04-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,128,82.00,99.80
+2026-04-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,123,93.00,120.93
+2026-05-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,188,130.00,155.77
+2026-05-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,166,269.00,238.56
+2026-05-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,183,147.00,138.97
+2026-05-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,135,117.00,112.30
+2026-05-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,153,117.00,124.87
+2026-05-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,162,135.00,144.47
+2026-05-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,194,209.00,190.84
+2026-05-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,122,133.00,124.66
+2026-05-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,104,123.00,108.82
+2026-05-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,104,103.00,111.40
+2026-05-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,116,140.00,128.61
+2026-05-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,193,202.00,177.81
+2026-05-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,152,101.00,97.56
+2026-05-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,95,88.00,84.96
+2026-05-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,77,107.00,104.53
+2026-05-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,89,92.00,72.61
+2026-05-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,77,96.00,88.34
+2026-05-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,61,54.00,48.41
+2026-05-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,52,45.00,39.52
+2026-05-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,55,57.00,52.59
+2026-05-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,46,58.00,59.89
+2026-05-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,65,65.00,70.75
+2026-05-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,38,41.00,44.84
+2026-05-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,33,41.00,38.67
+2026-05-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,50,50.00,46.01
+2026-05-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,43,46.00,48.74
+2026-05-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,78,76.00,64.26
+2026-05-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,24,46.00,41.06
+2026-05-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,40,26.00,29.75
+2026-05-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,39,36.00,36.73
+2026-05-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,40,77.00,59.61
+2026-05-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,70,38.00,53.63
+2026-05-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,26,40.00,36.94
+2026-05-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,36,23.00,29.26
+2026-05-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,30,59.00,41.05
+2026-05-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,45,52.00,46.99
+2026-05-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,92,91.00,75.81
+2026-05-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,13,38.00,35.99
+2026-05-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,33,37.00,30.75
+2026-05-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,44,16.00,33.63
+2026-05-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,32,32.00,42.59
+2026-05-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,48,79.00,67.72
+2026-05-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,19,40.00,34.17
+2026-05-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,29,22.00,28.91
+2026-05-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,31,46.00,35.52
+2026-05-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,175,150.00,142.46
+2026-05-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,179,159.00,172.85
+2026-05-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,113,116.00,121.57
+2026-05-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,81,127.00,102.56
+2026-05-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,122,146.00,127.84
+2026-05-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,128,115.00,125.33
+2026-05-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,192,188.00,171.49
+2026-05-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,86,120.00,103.29
+2026-05-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,120,121.00,94.29
+2026-05-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,80,117.00,104.88
+2026-05-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,77,94.00,70.91
+2026-05-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,132,86.00,79.37
+2026-05-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,52,39.00,51.34
+2026-05-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,44,41.00,41.91
+2026-05-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,72,54.00,52.93
+2026-05-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,68,87.00,75.03
+2026-05-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,92,84.00,99.94
+2026-05-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,57,94.00,72.08
+2026-05-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,69,65.00,55.02
+2026-05-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,84,44.00,61.63
+2026-05-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,81,79.00,70.48
+2026-05-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,87,84.00,81.81
+2026-05-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,59,76.00,58.93
+2026-05-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,31,44.00,48.00
+2026-05-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,52,57.00,59.14
+2026-05-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,64,44.00,63.75
+2026-05-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,92,89.00,85.80
+2026-05-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,66,63.00,54.63
+2026-05-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,58,42.00,42.43
+2026-05-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,76,70.00,57.58
+2026-05-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,108,102.00,87.72
+2026-05-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,113,117.00,109.67
+2026-05-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,58,103.00,77.13
+2026-05-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,51,69.00,60.80
+2026-05-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,85,104.00,76.42
+2026-05-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,75,119.00,94.82
+2026-05-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,160,106.00,95.35
+2026-05-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,104,79.00,72.47
+2026-05-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,44,78.00,63.13
+2026-05-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,46,89.00,70.92
+2026-05-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,89,62.00,68.11
+2026-05-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,77,81.00,80.49
+2026-05-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,49,95.00,66.01
+2026-05-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,65,69.00,54.50
+2026-05-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,36,41.00,55.16
+2026-05-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,86,85.00,71.43
+2026-05-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,64,88.00,88.02
+2026-05-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,38,54.00,62.76
+2026-05-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,56,64.00,51.64
+2026-05-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,60,78.00,63.57
+2026-05-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,66,55.00,58.04
+2026-05-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,79,75.00,70.09
+2026-05-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,58,37.00,48.34
+2026-05-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,42,20.00,35.32
+2026-05-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,65,59.00,48.10
+2026-05-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,74,63.00,68.74
+2026-05-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,79,97.00,86.72
+2026-05-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,62,64.00,56.48
+2026-05-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,18,43.00,45.01
+2026-05-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,50,40.00,52.75
+2026-05-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,62,55.00,60.51
+2026-05-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,72,81.00,75.13
+2026-05-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,79,37.00,48.76
+2026-05-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,25,23.00,36.09
+2026-05-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,47,50.00,51.46
+2026-05-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,48,71.00,60.49
+2026-05-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,89,68.00,68.53
+2026-05-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,43,29.00,43.17
+2026-05-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,30,28.00,33.67
+2026-05-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,39,37.00,41.46
+2026-05-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,178,139.00,164.21
+2026-05-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,249,249.00,211.87
+2026-05-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,163,152.00,140.75
+2026-05-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,121,90.00,105.14
+2026-05-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,128,148.00,137.52
+2026-05-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,163,182.00,172.12
+2026-05-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,236,192.00,230.16
+2026-05-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,166,156.00,145.14
+2026-05-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,116,125.00,108.88
+2026-05-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,128,173.00,142.30
+2026-05-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,165,163.00,155.29
+2026-05-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,201,251.00,204.88
+2026-05-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,140,126.00,128.53
+2026-05-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,125,81.00,102.52
+2026-05-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,140,149.00,138.33
+2026-06-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,166,117.00,146.00
+2026-06-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,218,199.00,204.88
+2026-06-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,103,72.00,103.35
+2026-06-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,121,95.00,96.25
+2026-06-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,133,127.00,116.32
+2026-06-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,132,128.00,128.81
+2026-06-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,191,174.00,175.37
+2026-06-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,110,112.00,106.92
+2026-06-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,48,115.00,96.45
+2026-06-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,94,119.00,107.29
+2026-06-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,102,99.00,106.71
+2026-06-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,107,184.00,162.30
+2026-06-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,75,78.00,85.58
+2026-06-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,36,60.00,67.80
+2026-06-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,64,69.00,82.51
+2026-06-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,63,47.00,57.54
+2026-06-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,93,73.00,72.48
+2026-06-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,60,26.00,42.93
+2026-06-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,57,39.00,35.97
+2026-06-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,33,43.00,44.58
+2026-06-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,41,45.00,55.58
+2026-06-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,81,89.00,79.58
+2026-06-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,37,41.00,42.55
+2026-06-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,14,37.00,32.90
+2026-06-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,50,32.00,39.95
+2026-06-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,34,41.00,44.71
+2026-06-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,70,36.00,52.81
+2026-06-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,37,31.00,35.45
+2026-06-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,21,38.00,28.90
+2026-06-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,32,39.00,35.18
+2026-06-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,53,48.00,49.57
+2026-06-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,47,60.00,54.76
+2026-06-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,17,37.00,32.93
+2026-06-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,26,38.00,27.35
+2026-06-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,20,45.00,35.31
+2026-06-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,43,42.00,42.68
+2026-06-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,28,38.00,52.69
+2026-06-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,39,11.00,31.91
+2026-06-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,17,17.00,27.15
+2026-06-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,28,33.00,31.23
+2026-06-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,32,35.00,39.31
+2026-06-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,35,22.00,52.54
+2026-06-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,31,37.00,30.89
+2026-06-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,45,28.00,27.15
+2026-06-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,28,23.00,30.07
+2026-06-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,133,120.00,134.73
+2026-06-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,167,174.00,169.35
+2026-06-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,139,117.00,113.06
+2026-06-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,118,83.00,89.08
+2026-06-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,99,100.00,107.42
+2026-06-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,120,133.00,118.92
+2026-06-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,154,122.00,140.90
+2026-06-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,83,101.00,93.39
+2026-06-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,46,83.00,82.49
+2026-06-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,96,94.00,92.55
+2026-06-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,76,48.00,61.45
+2026-06-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,72,100.00,81.46
+2026-06-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,21,73.00,53.46
+2026-06-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,31,30.00,37.89
+2026-06-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,74,76.00,53.68
+2026-06-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,73,92.00,75.38
+2026-06-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,105,76.00,89.61
+2026-06-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,101,80.00,68.37
+2026-06-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,43,28.00,49.13
+2026-06-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,60,57.00,63.39
+2026-06-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,102,52.00,64.63
+2026-06-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,71,77.00,76.90
+2026-06-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,40,86.00,56.12
+2026-06-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,63,53.00,46.18
+2026-06-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,64,33.00,52.07
+2026-06-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,66,68.00,65.22
+2026-06-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,105,82.00,77.15
+2026-06-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,56,90.00,60.10
+2026-06-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,29,35.00,38.43
+2026-06-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,47,85.00,55.90
+2026-06-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,106,122.00,90.33
+2026-06-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,109,86.00,98.93
+2026-06-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,84,71.00,69.06
+2026-06-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,30,69.00,57.53
+2026-06-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,70,87.00,66.65
+2026-06-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,78,66.00,76.23
+2026-06-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,113,87.00,89.56
+2026-06-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,57,84.00,64.68
+2026-06-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,52,57.00,55.44
+2026-06-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,44,51.00,60.66
+2026-06-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,75,61.00,64.50
+2026-06-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,51,86.00,75.20
+2026-06-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,75,61.00,57.64
+2026-06-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,60,42.00,46.16
+2026-06-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,72,56.00,54.50
+2026-06-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,49,110.00,74.63
+2026-06-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,104,95.00,87.70
+2026-06-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,40,17.00,56.95
+2026-06-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,72,49.00,46.97
+2026-06-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,82,64.00,57.82
+2026-06-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,70,60.00,56.73
+2026-06-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,75,55.00,64.70
+2026-06-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,34,57.00,48.67
+2026-06-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,48,34.00,33.78
+2026-06-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,61,64.00,49.20
+2026-06-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,102,83.00,67.74
+2026-06-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,104,63.00,75.34
+2026-06-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,76,72.00,55.80
+2026-06-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,53,66.00,47.52
+2026-06-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,67,26.00,48.79
+2026-06-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,71,52.00,59.54
+2026-06-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,91,64.00,70.52
+2026-06-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,41,36.00,46.40
+2026-06-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,59,57.00,40.13
+2026-06-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,37,63.00,51.39
+2026-06-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,44,70.00,59.58
+2026-06-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,64,60.00,63.97
+2026-06-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,32,43.00,42.53
+2026-06-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,59,42.00,33.97
+2026-06-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,28,27.00,38.50
+2026-06-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,172,125.00,144.59
+2026-06-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,271,208.00,181.98
+2026-06-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,131,95.00,120.12
+2026-06-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,89,91.00,98.88
+2026-06-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,154,114.00,119.06
+2026-06-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,195,177.00,170.27
+2026-06-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,214,228.00,218.34
+2026-06-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,138,208.00,155.10
+2026-06-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,131,94.00,105.24
+2026-06-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,133,151.00,144.64
+2026-06-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,179,172.00,149.29
+2026-06-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,200,239.00,191.99
+2026-06-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,138,90.00,110.48
+2026-06-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,124,75.00,88.27
+2026-06-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,114,134.00,122.01
+2026-07-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,147,174.00,148.40
+2026-07-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,248,198.00,203.03
+2026-07-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,98,106.00,118.17
+2026-07-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,125,104.00,98.55
+2026-07-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,127,121.00,115.42
+2026-07-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,155,151.00,136.79
+2026-07-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,252,185.00,184.31
+2026-07-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,106,126.00,114.37
+2026-07-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,73,63.00,81.68
+2026-07-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,133,115.00,108.55
+2026-07-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,99,153.00,130.53
+2026-07-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,153,131.00,156.54
+2026-07-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,88,105.00,89.37
+2026-07-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,100,54.00,66.54
+2026-07-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,119,81.00,82.97
+2026-07-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,65,60.00,60.39
+2026-07-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,82,91.00,80.20
+2026-07-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,38,33.00,42.61
+2026-07-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,40,19.00,33.85
+2026-07-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,36,63.00,52.97
+2026-07-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,95,63.00,59.26
+2026-07-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,73,84.00,78.62
+2026-07-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,29,41.00,43.16
+2026-07-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,52,25.00,32.83
+2026-07-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,42,31.00,37.88
+2026-07-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,47,41.00,45.09
+2026-07-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,65,46.00,53.79
+2026-07-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,27,36.00,35.53
+2026-07-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,40,67.00,40.82
+2026-07-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,35,41.00,35.98
+2026-07-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,45,36.00,44.25
+2026-07-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,44,93.00,74.06
+2026-07-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,48,18.00,32.64
+2026-07-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,32,25.00,28.03
+2026-07-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,22,23.00,31.52
+2026-07-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,28,34.00,41.44
+2026-07-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,64,42.00,50.79
+2026-07-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,33,52.00,36.00
+2026-07-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,20,48.00,31.81
+2026-07-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,31,33.00,32.05
+2026-07-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,62,34.00,39.72
+2026-07-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,58,83.00,70.44
+2026-07-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,17,37.00,31.82
+2026-07-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,47,31.00,28.03
+2026-07-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,30,28.00,31.00
+2026-07-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,151,145.00,136.53
+2026-07-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,247,173.00,173.86
+2026-07-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,128,169.00,123.34
+2026-07-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,76,108.00,91.42
+2026-07-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,127,123.00,117.50
+2026-07-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,101,93.00,116.52
+2026-07-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,152,172.00,145.32
+2026-07-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,109,96.00,93.48
+2026-07-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,59,46.00,74.63
+2026-07-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,143,94.00,92.70
+2026-07-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,60,63.00,65.95
+2026-07-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,97,54.00,73.22
+2026-07-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,42,29.00,47.72
+2026-07-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,39,41.00,41.65
+2026-07-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,67,53.00,50.74
+2026-07-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,72,82.00,78.44
+2026-07-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,79,104.00,96.70
+2026-07-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,56,112.00,78.93
+2026-07-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,51,59.00,50.88
+2026-07-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,66,106.00,71.67
+2026-07-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,68,57.00,66.97
+2026-07-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,126,109.00,82.51
+2026-07-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,46,44.00,54.73
+2026-07-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,34,86.00,54.09
+2026-07-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,70,63.00,55.83
+2026-07-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,67,64.00,66.10
+2026-07-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,92,102.00,84.88
+2026-07-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,81,39.00,54.32
+2026-07-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,52,56.00,43.68
+2026-07-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,60,62.00,53.86
+2026-07-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,109,114.00,90.75
+2026-07-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,184,147.00,115.36
+2026-07-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,84,77.00,72.80
+2026-07-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,53,63.00,60.87
+2026-07-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,101,62.00,71.27
+2026-07-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,97,106.00,80.50
+2026-07-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,143,120.00,99.73
+2026-07-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,69,59.00,67.37
+2026-07-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,51,57.00,58.86
+2026-07-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,101,52.00,65.30
+2026-07-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,87,88.00,67.37
+2026-07-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,79,71.00,77.13
+2026-07-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,72,66.00,58.11
+2026-07-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,47,57.00,49.99
+2026-07-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,64,66.00,55.71
+2026-07-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,94,97.00,76.23
+2026-07-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,109,107.00,91.93
+2026-07-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,80,82.00,65.03
+2026-07-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,34,35.00,46.39
+2026-07-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,73,75.00,60.39
+2026-07-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,84,80.00,59.14
+2026-07-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,80,74.00,70.52
+2026-07-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,70,68.00,51.32
+2026-07-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,20,11.00,34.68
+2026-07-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,51,55.00,48.84
+2026-07-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,78,46.00,66.25
+2026-07-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,94,72.00,78.28
+2026-07-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,64,98.00,66.86
+2026-07-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,41,58.00,47.11
+2026-07-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,45,53.00,53.72
+2026-07-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,59,70.00,64.11
+2026-07-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,99,87.00,76.33
+2026-07-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,36,50.00,51.19
+2026-07-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,59,41.00,38.95
+2026-07-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,73,46.00,50.40
+2026-07-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,48,65.00,57.77
+2026-07-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,66,101.00,75.52
+2026-07-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,40,56.00,46.18
+2026-07-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,54,27.00,33.30
+2026-07-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,60,45.00,43.29
+2026-07-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,202,157.00,149.91
+2026-07-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,250,230.00,196.80
+2026-07-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,178,145.00,129.88
+2026-07-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,96,87.00,100.00
+2026-07-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,100,160.00,133.87
+2026-07-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,172,147.00,172.88
+2026-07-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,199,210.00,217.80
+2026-07-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,141,172.00,140.33
+2026-07-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,138,105.00,108.69
+2026-07-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,144,109.00,137.09
+2026-07-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,153,171.00,151.14
+2026-07-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,193,243.00,201.76
+2026-07-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,146,106.00,122.93
+2026-07-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,116,95.00,97.30
+2026-07-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,143,135.00,127.21
+2026-08-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,220,145.00,151.99
+2026-08-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,213,212.00,195.66
+2026-08-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,146,103.00,113.53
+2026-08-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,130,84.00,92.43
+2026-08-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,150,124.00,116.73
+2026-08-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,138,137.00,136.41
+2026-08-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,204,190.00,193.99
+2026-08-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,128,127.00,114.63
+2026-08-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,102,97.00,89.22
+2026-08-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,99,90.00,105.75
+2026-08-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,90,114.00,121.09
+2026-08-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,152,117.00,144.15
+2026-08-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,123,79.00,85.58
+2026-08-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,94,57.00,69.06
+2026-08-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,79,88.00,86.59
+2026-08-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,77,40.00,58.03
+2026-08-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,86,85.00,79.28
+2026-08-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,62,49.00,45.29
+2026-08-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,54,26.00,33.54
+2026-08-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,33,48.00,46.90
+2026-08-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,76,63.00,60.98
+2026-08-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,77,49.00,65.45
+2026-08-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,61,60.00,47.42
+2026-08-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,34,19.00,32.14
+2026-08-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,41,32.00,38.93
+2026-08-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,44,41.00,45.00
+2026-08-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,100,44.00,51.26
+2026-08-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,29,32.00,35.16
+2026-08-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,32,36.00,30.00
+2026-08-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,45,47.00,37.02
+2026-08-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,46,52.00,46.69
+2026-08-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,59,54.00,59.53
+2026-08-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,27,34.00,33.43
+2026-08-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,30,35.00,29.25
+2026-08-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,23,47.00,34.51
+2026-08-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,52,48.00,44.80
+2026-08-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,57,75.00,62.33
+2026-08-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,30,40.00,35.01
+2026-08-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,18,34.00,29.38
+2026-08-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,36,30.00,31.55
+2026-08-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,43,15.00,39.22
+2026-08-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,67,55.00,59.68
+2026-08-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,42,23.00,31.32
+2026-08-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,34,18.00,28.32
+2026-08-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,27,30.00,31.43
+2026-08-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,185,134.00,141.05
+2026-08-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,198,160.00,175.58
+2026-08-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,149,93.00,109.83
+2026-08-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,90,59.00,80.75
+2026-08-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,138,89.00,109.02
+2026-08-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,93,107.00,117.49
+2026-08-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,136,157.00,146.38
+2026-08-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,94,87.00,90.81
+2026-08-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,54,63.00,75.23
+2026-08-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,107,93.00,91.94
+2026-08-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,108,74.00,66.79
+2026-08-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,59,75.00,76.62
+2026-08-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,43,39.00,49.64
+2026-08-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,39,40.00,40.91
+2026-08-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,83,55.00,50.40
+2026-08-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,95,50.00,72.97
+2026-08-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,85,132.00,103.94
+2026-08-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,69,73.00,70.85
+2026-08-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,81,40.00,47.83
+2026-08-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,83,87.00,66.32
+2026-08-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,85,71.00,69.78
+2026-08-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,125,79.00,79.81
+2026-08-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,46,31.00,53.44
+2026-08-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,34,45.00,49.63
+2026-08-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,75,52.00,56.48
+2026-08-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,68,61.00,66.10
+2026-08-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,94,78.00,80.36
+2026-08-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,53,44.00,53.81
+2026-08-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,38,39.00,41.32
+2026-08-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,83,50.00,53.39
+2026-08-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,137,106.00,86.02
+2026-08-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,133,157.00,117.68
+2026-08-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,85,95.00,77.65
+2026-08-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,57,67.00,61.46
+2026-08-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,91,85.00,73.28
+2026-08-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,101,61.00,77.52
+2026-08-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,121,102.00,98.76
+2026-08-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,78,70.00,71.84
+2026-08-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,71,81.00,62.12
+2026-08-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,74,74.00,69.20
+2026-08-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,69,89.00,69.12
+2026-08-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,110,94.00,85.08
+2026-08-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,89,68.00,58.78
+2026-08-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,84,37.00,45.81
+2026-08-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,51,42.00,54.45
+2026-08-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,81,46.00,71.28
+2026-08-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,86,87.00,87.11
+2026-08-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,47,89.00,66.63
+2026-08-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,54,52.00,48.63
+2026-08-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,67,55.00,60.04
+2026-08-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,65,43.00,57.37
+2026-08-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,52,95.00,77.18
+2026-08-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,62,35.00,47.09
+2026-08-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,35,37.00,35.01
+2026-08-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,42,32.00,46.26
+2026-08-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,72,40.00,65.79
+2026-08-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,115,89.00,85.60
+2026-08-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,69,48.00,57.95
+2026-08-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,71,65.00,48.36
+2026-08-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,65,54.00,52.65
+2026-08-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,64,85.00,63.69
+2026-08-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,94,75.00,75.23
+2026-08-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,56,53.00,50.41
+2026-08-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,40,65.00,45.68
+2026-08-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,37,50.00,49.76
+2026-08-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,90,89.00,62.76
+2026-08-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,71,39.00,63.07
+2026-08-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,31,26.00,42.70
+2026-08-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,28,69.00,47.23
+2026-08-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,39,34.00,40.99
+2026-08-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,181,148.00,154.17
+2026-08-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,206,166.00,203.62
+2026-08-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,119,98.00,127.02
+2026-08-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,77,71.00,95.65
+2026-08-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,96,154.00,130.37
+2026-08-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,173,201.00,171.23
+2026-08-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,267,232.00,224.06
+2026-08-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,162,139.00,146.35
+2026-08-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,140,92.00,108.35
+2026-08-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,126,134.00,141.60
+2026-08-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,168,180.00,153.19
+2026-08-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,202,203.00,213.13
+2026-08-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,153,140.00,120.93
+2026-08-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,141,97.00,98.76
+2026-08-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,154,129.00,129.42

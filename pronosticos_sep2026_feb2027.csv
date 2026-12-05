@@ -1,0 +1,781 @@
+﻿periodo,id_producto,producto,categoria,subcategoria,zona,modelo,unidades_pronosticadas,precio_neto_unitario_estimado_mxn,ingresos_estimados_mxn,fecha_corte_entrenamiento,tipo_dato
+2026-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),201,188.90,37968.90,2026-08-31,Pronóstico sintético
+2026-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),219,184.72,40453.68,2026-08-31,Pronóstico sintético
+2026-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),147,186.18,27368.46,2026-08-31,Pronóstico sintético
+2026-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),142,182.23,25876.66,2026-08-31,Pronóstico sintético
+2026-09-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),157,181.29,28462.53,2026-08-31,Pronóstico sintético
+2026-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),168,226.33,38023.44,2026-08-31,Pronóstico sintético
+2026-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),204,220.33,44947.32,2026-08-31,Pronóstico sintético
+2026-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),140,221.04,30945.60,2026-08-31,Pronóstico sintético
+2026-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),92,216.42,19910.64,2026-08-31,Pronóstico sintético
+2026-09-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),119,215.63,25659.97,2026-08-31,Pronóstico sintético
+2026-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),117,155.66,18212.22,2026-08-31,Pronóstico sintético
+2026-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),159,151.58,24101.22,2026-08-31,Pronóstico sintético
+2026-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),108,157.51,17011.08,2026-08-31,Pronóstico sintético
+2026-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),94,149.89,14089.66,2026-08-31,Pronóstico sintético
+2026-09-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),90,149.77,13479.30,2026-08-31,Pronóstico sintético
+2026-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),70,212.59,14881.30,2026-08-31,Pronóstico sintético
+2026-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),94,206.01,19364.94,2026-08-31,Pronóstico sintético
+2026-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),63,205.97,12976.11,2026-08-31,Pronóstico sintético
+2026-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),47,203.34,9556.98,2026-08-31,Pronóstico sintético
+2026-09-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),56,193.56,10839.36,2026-08-31,Pronóstico sintético
+2026-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),69,137.33,9475.77,2026-08-31,Pronóstico sintético
+2026-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),72,131.46,9465.12,2026-08-31,Pronóstico sintético
+2026-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),53,133.20,7059.60,2026-08-31,Pronóstico sintético
+2026-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),52,131.97,6862.44,2026-08-31,Pronóstico sintético
+2026-09-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),42,131.71,5531.82,2026-08-31,Pronóstico sintético
+2026-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),62,173.71,10770.02,2026-08-31,Pronóstico sintético
+2026-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),77,176.60,13598.20,2026-08-31,Pronóstico sintético
+2026-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),40,174.51,6980.40,2026-08-31,Pronóstico sintético
+2026-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),36,174.64,6287.04,2026-08-31,Pronóstico sintético
+2026-09-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),41,168.73,6917.93,2026-08-31,Pronóstico sintético
+2026-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),57,251.47,14333.79,2026-08-31,Pronóstico sintético
+2026-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),65,246.02,15991.30,2026-08-31,Pronóstico sintético
+2026-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),42,243.96,10246.32,2026-08-31,Pronóstico sintético
+2026-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),33,243.52,8036.16,2026-08-31,Pronóstico sintético
+2026-09-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),37,239.02,8843.74,2026-08-31,Pronóstico sintético
+2026-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),52,142.94,7432.88,2026-08-31,Pronóstico sintético
+2026-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),62,139.55,8652.10,2026-08-31,Pronóstico sintético
+2026-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),51,137.83,7029.33,2026-08-31,Pronóstico sintético
+2026-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),33,137.81,4547.73,2026-08-31,Pronóstico sintético
+2026-09-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),37,140.14,5185.18,2026-08-31,Pronóstico sintético
+2026-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),59,190.03,11211.77,2026-08-31,Pronóstico sintético
+2026-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),68,190.40,12947.20,2026-08-31,Pronóstico sintético
+2026-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),38,189.31,7193.78,2026-08-31,Pronóstico sintético
+2026-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),33,183.08,6041.64,2026-08-31,Pronóstico sintético
+2026-09-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),38,187.89,7139.82,2026-08-31,Pronóstico sintético
+2026-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),171,82.91,14177.61,2026-08-31,Pronóstico sintético
+2026-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),214,80.84,17299.76,2026-08-31,Pronóstico sintético
+2026-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),145,82.08,11901.60,2026-08-31,Pronóstico sintético
+2026-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),89,81.58,7260.62,2026-08-31,Pronóstico sintético
+2026-09-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),137,80.55,11035.35,2026-08-31,Pronóstico sintético
+2026-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),113,113.50,12825.50,2026-08-31,Pronóstico sintético
+2026-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),149,110.19,16418.31,2026-08-31,Pronóstico sintético
+2026-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),92,112.39,10339.88,2026-08-31,Pronóstico sintético
+2026-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),73,109.44,7989.12,2026-08-31,Pronóstico sintético
+2026-09-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),94,108.44,10193.36,2026-08-31,Pronóstico sintético
+2026-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),72,173.94,12523.68,2026-08-31,Pronóstico sintético
+2026-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),84,172.99,14531.16,2026-08-31,Pronóstico sintético
+2026-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),51,169.77,8658.27,2026-08-31,Pronóstico sintético
+2026-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),41,171.09,7014.69,2026-08-31,Pronóstico sintético
+2026-09-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),61,169.06,10312.66,2026-08-31,Pronóstico sintético
+2026-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),84,223.34,18760.56,2026-08-31,Pronóstico sintético
+2026-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),102,226.38,23090.76,2026-08-31,Pronóstico sintético
+2026-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),66,222.50,14685.00,2026-08-31,Pronóstico sintético
+2026-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),54,217.54,11747.16,2026-08-31,Pronóstico sintético
+2026-09-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),70,218.33,15283.10,2026-08-31,Pronóstico sintético
+2026-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),76,369.17,28056.92,2026-08-31,Pronóstico sintético
+2026-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),95,361.69,34360.55,2026-08-31,Pronóstico sintético
+2026-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),53,366.02,19399.06,2026-08-31,Pronóstico sintético
+2026-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),45,346.55,15594.75,2026-08-31,Pronóstico sintético
+2026-09-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),65,354.88,23067.20,2026-08-31,Pronóstico sintético
+2026-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),68,274.73,18681.64,2026-08-31,Pronóstico sintético
+2026-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),94,266.88,25086.72,2026-08-31,Pronóstico sintético
+2026-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),59,269.94,15926.46,2026-08-31,Pronóstico sintético
+2026-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),42,261.56,10985.52,2026-08-31,Pronóstico sintético
+2026-09-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),65,260.28,16918.20,2026-08-31,Pronóstico sintético
+2026-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),102,129.25,13183.50,2026-08-31,Pronóstico sintético
+2026-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),132,125.39,16551.48,2026-08-31,Pronóstico sintético
+2026-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),77,127.20,9794.40,2026-08-31,Pronóstico sintético
+2026-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),51,122.88,6266.88,2026-08-31,Pronóstico sintético
+2026-09-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),79,123.94,9791.26,2026-08-31,Pronóstico sintético
+2026-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),87,96.73,8415.51,2026-08-31,Pronóstico sintético
+2026-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),109,96.95,10567.55,2026-08-31,Pronóstico sintético
+2026-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),66,97.86,6458.76,2026-08-31,Pronóstico sintético
+2026-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),53,93.88,4975.64,2026-08-31,Pronóstico sintético
+2026-09-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),67,94.01,6298.67,2026-08-31,Pronóstico sintético
+2026-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),69,422.77,29171.13,2026-08-31,Pronóstico sintético
+2026-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),84,402.11,33777.24,2026-08-31,Pronóstico sintético
+2026-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),63,411.39,25917.57,2026-08-31,Pronóstico sintético
+2026-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),53,403.16,21367.48,2026-08-31,Pronóstico sintético
+2026-09-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),56,404.26,22638.56,2026-08-31,Pronóstico sintético
+2026-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),74,324.10,23983.40,2026-08-31,Pronóstico sintético
+2026-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),104,312.07,32455.28,2026-08-31,Pronóstico sintético
+2026-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),55,306.24,16843.20,2026-08-31,Pronóstico sintético
+2026-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),47,307.29,14442.63,2026-08-31,Pronóstico sintético
+2026-09-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),65,303.46,19724.90,2026-08-31,Pronóstico sintético
+2026-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),61,452.42,27597.62,2026-08-31,Pronóstico sintético
+2026-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),71,431.40,30629.40,2026-08-31,Pronóstico sintético
+2026-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),55,444.85,24466.75,2026-08-31,Pronóstico sintético
+2026-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),39,432.58,16870.62,2026-08-31,Pronóstico sintético
+2026-09-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),49,430.14,21076.86,2026-08-31,Pronóstico sintético
+2026-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),70,263.44,18440.80,2026-08-31,Pronóstico sintético
+2026-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),103,258.26,26600.78,2026-08-31,Pronóstico sintético
+2026-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),67,257.14,17228.38,2026-08-31,Pronóstico sintético
+2026-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),52,245.94,12788.88,2026-08-31,Pronóstico sintético
+2026-09-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),58,252.03,14617.74,2026-08-31,Pronóstico sintético
+2026-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),64,195.47,12510.08,2026-08-31,Pronóstico sintético
+2026-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),96,190.44,18282.24,2026-08-31,Pronóstico sintético
+2026-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),49,188.23,9223.27,2026-08-31,Pronóstico sintético
+2026-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),41,180.62,7405.42,2026-08-31,Pronóstico sintético
+2026-09-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),54,190.05,10262.70,2026-08-31,Pronóstico sintético
+2026-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),56,339.72,19024.32,2026-08-31,Pronóstico sintético
+2026-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),68,339.59,23092.12,2026-08-31,Pronóstico sintético
+2026-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),43,336.82,14483.26,2026-08-31,Pronóstico sintético
+2026-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),35,334.24,11698.40,2026-08-31,Pronóstico sintético
+2026-09-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),42,328.66,13803.72,2026-08-31,Pronóstico sintético
+2026-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,Gradient Boosting (recursivo),172,492.19,84656.68,2026-08-31,Pronóstico sintético
+2026-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,Gradient Boosting (recursivo),229,469.68,107556.72,2026-08-31,Pronóstico sintético
+2026-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,Gradient Boosting (recursivo),143,481.24,68817.32,2026-08-31,Pronóstico sintético
+2026-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,Gradient Boosting (recursivo),96,474.72,45573.12,2026-08-31,Pronóstico sintético
+2026-09-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,Gradient Boosting (recursivo),121,470.04,56874.84,2026-08-31,Pronóstico sintético
+2026-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,Gradient Boosting (recursivo),174,572.62,99635.88,2026-08-31,Pronóstico sintético
+2026-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,Gradient Boosting (recursivo),250,555.30,138825.00,2026-08-31,Pronóstico sintético
+2026-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,Gradient Boosting (recursivo),153,563.63,86235.39,2026-08-31,Pronóstico sintético
+2026-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,Gradient Boosting (recursivo),111,547.47,60769.17,2026-08-31,Pronóstico sintético
+2026-09-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,Gradient Boosting (recursivo),139,549.10,76324.90,2026-08-31,Pronóstico sintético
+2026-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,Gradient Boosting (recursivo),171,396.09,67731.39,2026-08-31,Pronóstico sintético
+2026-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,Gradient Boosting (recursivo),232,385.96,89542.72,2026-08-31,Pronóstico sintético
+2026-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,Gradient Boosting (recursivo),148,390.81,57839.88,2026-08-31,Pronóstico sintético
+2026-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,Gradient Boosting (recursivo),122,383.08,46735.76,2026-08-31,Pronóstico sintético
+2026-09-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,Gradient Boosting (recursivo),146,374.97,54745.62,2026-08-31,Pronóstico sintético
+2026-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),242,189.50,45859.00,2026-08-31,Pronóstico sintético
+2026-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),305,185.31,56519.55,2026-08-31,Pronóstico sintético
+2026-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),180,186.78,33620.40,2026-08-31,Pronóstico sintético
+2026-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),172,182.81,31443.32,2026-08-31,Pronóstico sintético
+2026-10-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),199,181.87,36192.13,2026-08-31,Pronóstico sintético
+2026-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),251,227.05,56989.55,2026-08-31,Pronóstico sintético
+2026-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),285,221.04,62996.40,2026-08-31,Pronóstico sintético
+2026-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),203,221.75,45015.25,2026-08-31,Pronóstico sintético
+2026-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),149,217.12,32350.88,2026-08-31,Pronóstico sintético
+2026-10-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),193,216.32,41749.76,2026-08-31,Pronóstico sintético
+2026-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),168,156.15,26233.20,2026-08-31,Pronóstico sintético
+2026-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),202,152.07,30718.14,2026-08-31,Pronóstico sintético
+2026-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),176,158.01,27809.76,2026-08-31,Pronóstico sintético
+2026-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),123,150.37,18495.51,2026-08-31,Pronóstico sintético
+2026-10-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),132,150.25,19833.00,2026-08-31,Pronóstico sintético
+2026-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),112,213.27,23886.24,2026-08-31,Pronóstico sintético
+2026-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),130,206.67,26867.10,2026-08-31,Pronóstico sintético
+2026-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),70,206.63,14464.10,2026-08-31,Pronóstico sintético
+2026-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),77,203.98,15706.46,2026-08-31,Pronóstico sintético
+2026-10-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),69,194.18,13398.42,2026-08-31,Pronóstico sintético
+2026-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),87,137.77,11985.99,2026-08-31,Pronóstico sintético
+2026-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),109,131.88,14374.92,2026-08-31,Pronóstico sintético
+2026-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),74,133.63,9888.62,2026-08-31,Pronóstico sintético
+2026-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),57,132.39,7546.23,2026-08-31,Pronóstico sintético
+2026-10-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),64,132.13,8456.32,2026-08-31,Pronóstico sintético
+2026-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),80,174.26,13940.80,2026-08-31,Pronóstico sintético
+2026-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),91,177.16,16121.56,2026-08-31,Pronóstico sintético
+2026-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),62,175.07,10854.34,2026-08-31,Pronóstico sintético
+2026-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),46,175.19,8058.74,2026-08-31,Pronóstico sintético
+2026-10-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),69,169.27,11679.63,2026-08-31,Pronóstico sintético
+2026-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),71,252.27,17911.17,2026-08-31,Pronóstico sintético
+2026-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),77,246.80,19003.60,2026-08-31,Pronóstico sintético
+2026-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),57,244.74,13950.18,2026-08-31,Pronóstico sintético
+2026-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),50,244.29,12214.50,2026-08-31,Pronóstico sintético
+2026-10-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),51,239.78,12228.78,2026-08-31,Pronóstico sintético
+2026-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),69,143.40,9894.60,2026-08-31,Pronóstico sintético
+2026-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),94,139.99,13159.06,2026-08-31,Pronóstico sintético
+2026-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),57,138.27,7881.39,2026-08-31,Pronóstico sintético
+2026-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),41,138.25,5668.25,2026-08-31,Pronóstico sintético
+2026-10-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),54,140.59,7591.86,2026-08-31,Pronóstico sintético
+2026-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),62,190.64,11819.68,2026-08-31,Pronóstico sintético
+2026-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),86,191.00,16426.00,2026-08-31,Pronóstico sintético
+2026-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),48,189.92,9116.16,2026-08-31,Pronóstico sintético
+2026-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),42,183.66,7713.72,2026-08-31,Pronóstico sintético
+2026-10-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),53,188.49,9989.97,2026-08-31,Pronóstico sintético
+2026-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),183,83.18,15221.94,2026-08-31,Pronóstico sintético
+2026-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),223,81.10,18085.30,2026-08-31,Pronóstico sintético
+2026-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),153,82.35,12599.55,2026-08-31,Pronóstico sintético
+2026-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),101,81.84,8265.84,2026-08-31,Pronóstico sintético
+2026-10-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),141,80.81,11394.21,2026-08-31,Pronóstico sintético
+2026-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),123,113.86,14004.78,2026-08-31,Pronóstico sintético
+2026-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),168,110.54,18570.72,2026-08-31,Pronóstico sintético
+2026-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),105,112.75,11838.75,2026-08-31,Pronóstico sintético
+2026-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),77,109.79,8453.83,2026-08-31,Pronóstico sintético
+2026-10-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),105,108.78,11421.90,2026-08-31,Pronóstico sintético
+2026-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),76,174.50,13262.00,2026-08-31,Pronóstico sintético
+2026-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),97,173.55,16834.35,2026-08-31,Pronóstico sintético
+2026-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),58,170.31,9877.98,2026-08-31,Pronóstico sintético
+2026-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),45,171.64,7723.80,2026-08-31,Pronóstico sintético
+2026-10-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),64,169.60,10854.40,2026-08-31,Pronóstico sintético
+2026-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),88,224.05,19716.40,2026-08-31,Pronóstico sintético
+2026-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),105,227.10,23845.50,2026-08-31,Pronóstico sintético
+2026-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),72,223.21,16071.12,2026-08-31,Pronóstico sintético
+2026-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),59,218.24,12876.16,2026-08-31,Pronóstico sintético
+2026-10-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),70,219.03,15332.10,2026-08-31,Pronóstico sintético
+2026-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),79,370.34,29256.86,2026-08-31,Pronóstico sintético
+2026-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),98,362.85,35559.30,2026-08-31,Pronóstico sintético
+2026-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),63,367.18,23132.34,2026-08-31,Pronóstico sintético
+2026-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),52,347.65,18077.80,2026-08-31,Pronóstico sintético
+2026-10-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),65,356.01,23140.65,2026-08-31,Pronóstico sintético
+2026-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),74,275.61,20395.14,2026-08-31,Pronóstico sintético
+2026-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),100,267.73,26773.00,2026-08-31,Pronóstico sintético
+2026-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),69,270.80,18685.20,2026-08-31,Pronóstico sintético
+2026-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),49,262.39,12857.11,2026-08-31,Pronóstico sintético
+2026-10-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),68,261.11,17755.48,2026-08-31,Pronóstico sintético
+2026-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),110,129.67,14263.70,2026-08-31,Pronóstico sintético
+2026-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),138,125.79,17359.02,2026-08-31,Pronóstico sintético
+2026-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),81,127.61,10336.41,2026-08-31,Pronóstico sintético
+2026-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),61,123.27,7519.47,2026-08-31,Pronóstico sintético
+2026-10-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),87,124.34,10817.58,2026-08-31,Pronóstico sintético
+2026-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),88,97.04,8539.52,2026-08-31,Pronóstico sintético
+2026-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),117,97.26,11379.42,2026-08-31,Pronóstico sintético
+2026-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),78,98.17,7657.26,2026-08-31,Pronóstico sintético
+2026-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),53,94.18,4991.54,2026-08-31,Pronóstico sintético
+2026-10-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),73,94.31,6884.63,2026-08-31,Pronóstico sintético
+2026-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),82,424.12,34777.84,2026-08-31,Pronóstico sintético
+2026-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),89,403.40,35902.60,2026-08-31,Pronóstico sintético
+2026-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),67,412.70,27650.90,2026-08-31,Pronóstico sintético
+2026-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),56,404.45,22649.20,2026-08-31,Pronóstico sintético
+2026-10-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),61,405.55,24738.55,2026-08-31,Pronóstico sintético
+2026-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),80,325.14,26011.20,2026-08-31,Pronóstico sintético
+2026-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),111,313.07,34750.77,2026-08-31,Pronóstico sintético
+2026-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),63,307.22,19354.86,2026-08-31,Pronóstico sintético
+2026-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),57,308.27,17571.39,2026-08-31,Pronóstico sintético
+2026-10-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),72,304.43,21918.96,2026-08-31,Pronóstico sintético
+2026-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),69,453.86,31316.34,2026-08-31,Pronóstico sintético
+2026-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),79,432.78,34189.62,2026-08-31,Pronóstico sintético
+2026-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),61,446.27,27222.47,2026-08-31,Pronóstico sintético
+2026-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),41,433.96,17792.36,2026-08-31,Pronóstico sintético
+2026-10-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),63,431.52,27185.76,2026-08-31,Pronóstico sintético
+2026-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),79,264.28,20878.12,2026-08-31,Pronóstico sintético
+2026-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),105,259.08,27203.40,2026-08-31,Pronóstico sintético
+2026-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),64,257.96,16509.44,2026-08-31,Pronóstico sintético
+2026-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),52,246.73,12829.96,2026-08-31,Pronóstico sintético
+2026-10-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),61,252.83,15422.63,2026-08-31,Pronóstico sintético
+2026-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),70,196.09,13726.30,2026-08-31,Pronóstico sintético
+2026-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),91,191.05,17385.55,2026-08-31,Pronóstico sintético
+2026-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),55,188.83,10385.65,2026-08-31,Pronóstico sintético
+2026-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),44,181.19,7972.36,2026-08-31,Pronóstico sintético
+2026-10-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),58,190.65,11057.70,2026-08-31,Pronóstico sintético
+2026-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),61,340.80,20788.80,2026-08-31,Pronóstico sintético
+2026-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),74,340.68,25210.32,2026-08-31,Pronóstico sintético
+2026-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),49,337.90,16557.10,2026-08-31,Pronóstico sintético
+2026-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),40,335.31,13412.40,2026-08-31,Pronóstico sintético
+2026-10-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),50,329.71,16485.50,2026-08-31,Pronóstico sintético
+2026-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,Gradient Boosting (recursivo),177,493.76,87395.52,2026-08-31,Pronóstico sintético
+2026-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,Gradient Boosting (recursivo),238,471.18,112140.84,2026-08-31,Pronóstico sintético
+2026-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,Gradient Boosting (recursivo),157,482.78,75796.46,2026-08-31,Pronóstico sintético
+2026-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,Gradient Boosting (recursivo),112,476.24,53338.88,2026-08-31,Pronóstico sintético
+2026-10-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,Gradient Boosting (recursivo),141,471.54,66487.14,2026-08-31,Pronóstico sintético
+2026-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,Gradient Boosting (recursivo),176,574.45,101103.20,2026-08-31,Pronóstico sintético
+2026-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,Gradient Boosting (recursivo),251,557.07,139824.57,2026-08-31,Pronóstico sintético
+2026-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,Gradient Boosting (recursivo),160,565.43,90468.80,2026-08-31,Pronóstico sintético
+2026-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,Gradient Boosting (recursivo),118,549.22,64807.96,2026-08-31,Pronóstico sintético
+2026-10-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,Gradient Boosting (recursivo),151,550.85,83178.35,2026-08-31,Pronóstico sintético
+2026-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,Gradient Boosting (recursivo),187,397.36,74306.32,2026-08-31,Pronóstico sintético
+2026-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,Gradient Boosting (recursivo),256,387.19,99120.64,2026-08-31,Pronóstico sintético
+2026-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,Gradient Boosting (recursivo),162,392.06,63513.72,2026-08-31,Pronóstico sintético
+2026-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,Gradient Boosting (recursivo),133,384.31,51113.23,2026-08-31,Pronóstico sintético
+2026-10-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,Gradient Boosting (recursivo),162,376.16,60937.92,2026-08-31,Pronóstico sintético
+2026-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),786,190.11,149426.46,2026-08-31,Pronóstico sintético
+2026-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),812,185.90,150950.80,2026-08-31,Pronóstico sintético
+2026-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),515,187.37,96495.55,2026-08-31,Pronóstico sintético
+2026-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),406,183.39,74456.34,2026-08-31,Pronóstico sintético
+2026-11-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),452,182.45,82467.40,2026-08-31,Pronóstico sintético
+2026-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),675,227.78,153751.50,2026-08-31,Pronóstico sintético
+2026-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),724,221.74,160539.76,2026-08-31,Pronóstico sintético
+2026-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),507,222.46,112787.22,2026-08-31,Pronóstico sintético
+2026-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),441,217.81,96054.21,2026-08-31,Pronóstico sintético
+2026-11-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),359,217.01,77906.59,2026-08-31,Pronóstico sintético
+2026-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),502,156.65,78638.30,2026-08-31,Pronóstico sintético
+2026-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),611,152.55,93208.05,2026-08-31,Pronóstico sintético
+2026-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),419,158.51,66415.69,2026-08-31,Pronóstico sintético
+2026-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),310,150.85,46763.50,2026-08-31,Pronóstico sintético
+2026-11-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),314,150.73,47329.22,2026-08-31,Pronóstico sintético
+2026-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),308,213.95,65896.60,2026-08-31,Pronóstico sintético
+2026-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),398,207.33,82517.34,2026-08-31,Pronóstico sintético
+2026-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),177,207.29,36690.33,2026-08-31,Pronóstico sintético
+2026-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),159,204.64,32537.76,2026-08-31,Pronóstico sintético
+2026-11-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),148,194.80,28830.40,2026-08-31,Pronóstico sintético
+2026-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),275,138.21,38007.75,2026-08-31,Pronóstico sintético
+2026-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),291,132.30,38499.30,2026-08-31,Pronóstico sintético
+2026-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),166,134.06,22253.96,2026-08-31,Pronóstico sintético
+2026-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),178,132.81,23640.18,2026-08-31,Pronóstico sintético
+2026-11-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),127,132.55,16833.85,2026-08-31,Pronóstico sintético
+2026-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),244,174.82,42656.08,2026-08-31,Pronóstico sintético
+2026-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),280,177.73,49764.40,2026-08-31,Pronóstico sintético
+2026-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),124,175.63,21778.12,2026-08-31,Pronóstico sintético
+2026-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),134,175.75,23550.50,2026-08-31,Pronóstico sintético
+2026-11-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),122,169.81,20716.82,2026-08-31,Pronóstico sintético
+2026-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),220,253.08,55677.60,2026-08-31,Pronóstico sintético
+2026-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),233,247.59,57688.47,2026-08-31,Pronóstico sintético
+2026-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),156,245.52,38301.12,2026-08-31,Pronóstico sintético
+2026-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),117,245.07,28673.19,2026-08-31,Pronóstico sintético
+2026-11-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),114,240.55,27422.70,2026-08-31,Pronóstico sintético
+2026-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),230,143.86,33087.80,2026-08-31,Pronóstico sintético
+2026-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),265,140.44,37216.60,2026-08-31,Pronóstico sintético
+2026-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),142,138.71,19696.82,2026-08-31,Pronóstico sintético
+2026-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),117,138.70,16227.90,2026-08-31,Pronóstico sintético
+2026-11-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),121,141.04,17065.84,2026-08-31,Pronóstico sintético
+2026-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),175,191.24,33467.00,2026-08-31,Pronóstico sintético
+2026-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),195,191.61,37363.95,2026-08-31,Pronóstico sintético
+2026-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),124,190.52,23624.48,2026-08-31,Pronóstico sintético
+2026-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),113,184.25,20820.25,2026-08-31,Pronóstico sintético
+2026-11-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),111,189.10,20990.10,2026-08-31,Pronóstico sintético
+2026-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),203,83.44,16938.32,2026-08-31,Pronóstico sintético
+2026-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),252,81.36,20502.72,2026-08-31,Pronóstico sintético
+2026-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),175,82.61,14456.75,2026-08-31,Pronóstico sintético
+2026-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),121,82.10,9934.10,2026-08-31,Pronóstico sintético
+2026-11-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),167,81.06,13537.02,2026-08-31,Pronóstico sintético
+2026-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),170,114.23,19419.10,2026-08-31,Pronóstico sintético
+2026-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),211,110.89,23397.79,2026-08-31,Pronóstico sintético
+2026-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),125,113.11,14138.75,2026-08-31,Pronóstico sintético
+2026-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),97,110.14,10683.58,2026-08-31,Pronóstico sintético
+2026-11-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),120,109.13,13095.60,2026-08-31,Pronóstico sintético
+2026-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),92,175.05,16104.60,2026-08-31,Pronóstico sintético
+2026-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),124,174.10,21588.40,2026-08-31,Pronóstico sintético
+2026-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),77,170.86,13156.22,2026-08-31,Pronóstico sintético
+2026-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),66,172.19,11364.54,2026-08-31,Pronóstico sintético
+2026-11-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),75,170.14,12760.50,2026-08-31,Pronóstico sintético
+2026-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),106,224.77,23825.62,2026-08-31,Pronóstico sintético
+2026-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),157,227.82,35767.74,2026-08-31,Pronóstico sintético
+2026-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),94,223.93,21049.42,2026-08-31,Pronóstico sintético
+2026-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),73,218.93,15981.89,2026-08-31,Pronóstico sintético
+2026-11-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),89,219.73,19555.97,2026-08-31,Pronóstico sintético
+2026-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),93,371.53,34552.29,2026-08-31,Pronóstico sintético
+2026-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),121,364.00,44044.00,2026-08-31,Pronóstico sintético
+2026-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),71,368.36,26153.56,2026-08-31,Pronóstico sintético
+2026-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),61,348.76,21274.36,2026-08-31,Pronóstico sintético
+2026-11-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),78,357.15,27857.70,2026-08-31,Pronóstico sintético
+2026-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),86,276.49,23778.14,2026-08-31,Pronóstico sintético
+2026-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),132,268.59,35453.88,2026-08-31,Pronóstico sintético
+2026-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),83,271.67,22548.61,2026-08-31,Pronóstico sintético
+2026-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),67,263.23,17636.41,2026-08-31,Pronóstico sintético
+2026-11-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),77,261.94,20169.38,2026-08-31,Pronóstico sintético
+2026-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),113,130.08,14699.04,2026-08-31,Pronóstico sintético
+2026-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),137,126.20,17289.40,2026-08-31,Pronóstico sintético
+2026-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),80,128.01,10240.80,2026-08-31,Pronóstico sintético
+2026-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),72,123.67,8904.24,2026-08-31,Pronóstico sintético
+2026-11-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),89,124.74,11101.86,2026-08-31,Pronóstico sintético
+2026-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),94,97.35,9150.90,2026-08-31,Pronóstico sintético
+2026-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),142,97.58,13856.36,2026-08-31,Pronóstico sintético
+2026-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),81,98.48,7976.88,2026-08-31,Pronóstico sintético
+2026-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),58,94.48,5479.84,2026-08-31,Pronóstico sintético
+2026-11-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),77,94.61,7284.97,2026-08-31,Pronóstico sintético
+2026-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),78,425.48,33187.44,2026-08-31,Pronóstico sintético
+2026-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),94,404.69,38040.86,2026-08-31,Pronóstico sintético
+2026-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),73,414.02,30223.46,2026-08-31,Pronóstico sintético
+2026-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),58,405.74,23532.92,2026-08-31,Pronóstico sintético
+2026-11-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),70,406.85,28479.50,2026-08-31,Pronóstico sintético
+2026-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),86,326.18,28051.48,2026-08-31,Pronóstico sintético
+2026-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),129,314.07,40515.03,2026-08-31,Pronóstico sintético
+2026-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),63,308.20,19416.60,2026-08-31,Pronóstico sintético
+2026-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),53,309.26,16390.78,2026-08-31,Pronóstico sintético
+2026-11-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),76,305.40,23210.40,2026-08-31,Pronóstico sintético
+2026-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),77,455.31,35058.87,2026-08-31,Pronóstico sintético
+2026-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),96,434.16,41679.36,2026-08-31,Pronóstico sintético
+2026-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),74,447.70,33129.80,2026-08-31,Pronóstico sintético
+2026-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),48,435.35,20896.80,2026-08-31,Pronóstico sintético
+2026-11-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),71,432.89,30735.19,2026-08-31,Pronóstico sintético
+2026-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),86,265.12,22800.32,2026-08-31,Pronóstico sintético
+2026-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),114,259.91,29629.74,2026-08-31,Pronóstico sintético
+2026-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),72,258.79,18632.88,2026-08-31,Pronóstico sintético
+2026-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),53,247.51,13118.03,2026-08-31,Pronóstico sintético
+2026-11-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),68,253.64,17247.52,2026-08-31,Pronóstico sintético
+2026-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),75,196.72,14754.00,2026-08-31,Pronóstico sintético
+2026-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),98,191.66,18782.68,2026-08-31,Pronóstico sintético
+2026-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),64,189.43,12123.52,2026-08-31,Pronóstico sintético
+2026-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),54,181.77,9815.58,2026-08-31,Pronóstico sintético
+2026-11-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),61,191.26,11666.86,2026-08-31,Pronóstico sintético
+2026-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),72,341.89,24616.08,2026-08-31,Pronóstico sintético
+2026-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),88,341.77,30075.76,2026-08-31,Pronóstico sintético
+2026-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),54,338.98,18304.92,2026-08-31,Pronóstico sintético
+2026-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),46,336.38,15473.48,2026-08-31,Pronóstico sintético
+2026-11-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),56,330.76,18522.56,2026-08-31,Pronóstico sintético
+2026-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,Gradient Boosting (recursivo),192,495.34,95105.28,2026-08-31,Pronóstico sintético
+2026-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,Gradient Boosting (recursivo),266,472.69,125735.54,2026-08-31,Pronóstico sintético
+2026-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,Gradient Boosting (recursivo),167,484.32,80881.44,2026-08-31,Pronóstico sintético
+2026-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,Gradient Boosting (recursivo),123,477.76,58764.48,2026-08-31,Pronóstico sintético
+2026-11-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,Gradient Boosting (recursivo),157,473.05,74268.85,2026-08-31,Pronóstico sintético
+2026-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,Gradient Boosting (recursivo),178,576.28,102577.84,2026-08-31,Pronóstico sintético
+2026-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,Gradient Boosting (recursivo),247,558.85,138035.95,2026-08-31,Pronóstico sintético
+2026-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,Gradient Boosting (recursivo),161,567.23,91324.03,2026-08-31,Pronóstico sintético
+2026-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,Gradient Boosting (recursivo),118,550.98,65015.64,2026-08-31,Pronóstico sintético
+2026-11-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,Gradient Boosting (recursivo),150,552.61,82891.50,2026-08-31,Pronóstico sintético
+2026-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,Gradient Boosting (recursivo),196,398.62,78129.52,2026-08-31,Pronóstico sintético
+2026-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,Gradient Boosting (recursivo),257,388.43,99826.51,2026-08-31,Pronóstico sintético
+2026-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,Gradient Boosting (recursivo),172,393.31,67649.32,2026-08-31,Pronóstico sintético
+2026-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,Gradient Boosting (recursivo),141,385.53,54359.73,2026-08-31,Pronóstico sintético
+2026-11-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,Gradient Boosting (recursivo),175,377.36,66038.00,2026-08-31,Pronóstico sintético
+2026-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),967,190.72,184426.24,2026-08-31,Pronóstico sintético
+2026-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),1006,186.49,187608.94,2026-08-31,Pronóstico sintético
+2026-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),725,187.97,136278.25,2026-08-31,Pronóstico sintético
+2026-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),548,183.98,100821.04,2026-08-31,Pronóstico sintético
+2026-12-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),543,183.03,99385.29,2026-08-31,Pronóstico sintético
+2026-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),910,228.50,207935.00,2026-08-31,Pronóstico sintético
+2026-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),1016,222.45,226009.20,2026-08-31,Pronóstico sintético
+2026-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),622,223.17,138811.74,2026-08-31,Pronóstico sintético
+2026-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),473,218.50,103350.50,2026-08-31,Pronóstico sintético
+2026-12-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),458,217.70,99706.60,2026-08-31,Pronóstico sintético
+2026-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),648,157.15,101833.20,2026-08-31,Pronóstico sintético
+2026-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),861,153.04,131767.44,2026-08-31,Pronóstico sintético
+2026-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),464,159.02,73785.28,2026-08-31,Pronóstico sintético
+2026-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),407,151.33,61591.31,2026-08-31,Pronóstico sintético
+2026-12-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),391,151.21,59123.11,2026-08-31,Pronóstico sintético
+2026-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),348,214.64,74694.72,2026-08-31,Pronóstico sintético
+2026-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),398,207.99,82780.02,2026-08-31,Pronóstico sintético
+2026-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),236,207.95,49076.20,2026-08-31,Pronóstico sintético
+2026-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),216,205.29,44342.64,2026-08-31,Pronóstico sintético
+2026-12-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),167,195.42,32635.14,2026-08-31,Pronóstico sintético
+2026-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),321,138.65,44506.65,2026-08-31,Pronóstico sintético
+2026-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),363,132.72,48177.36,2026-08-31,Pronóstico sintético
+2026-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),196,134.48,26358.08,2026-08-31,Pronóstico sintético
+2026-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),173,133.24,23050.52,2026-08-31,Pronóstico sintético
+2026-12-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),159,132.97,21142.23,2026-08-31,Pronóstico sintético
+2026-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),282,175.38,49457.16,2026-08-31,Pronóstico sintético
+2026-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),335,178.29,59727.15,2026-08-31,Pronóstico sintético
+2026-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),177,176.19,31185.63,2026-08-31,Pronóstico sintético
+2026-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),154,176.31,27151.74,2026-08-31,Pronóstico sintético
+2026-12-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),157,170.35,26744.95,2026-08-31,Pronóstico sintético
+2026-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),289,253.88,73371.32,2026-08-31,Pronóstico sintético
+2026-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),306,248.38,76004.28,2026-08-31,Pronóstico sintético
+2026-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),168,246.30,41378.40,2026-08-31,Pronóstico sintético
+2026-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),154,245.86,37862.44,2026-08-31,Pronóstico sintético
+2026-12-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),146,241.32,35232.72,2026-08-31,Pronóstico sintético
+2026-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),258,144.32,37234.56,2026-08-31,Pronóstico sintético
+2026-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),279,140.89,39308.31,2026-08-31,Pronóstico sintético
+2026-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),170,139.15,23655.50,2026-08-31,Pronóstico sintético
+2026-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),142,139.14,19757.88,2026-08-31,Pronóstico sintético
+2026-12-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),146,141.49,20657.54,2026-08-31,Pronóstico sintético
+2026-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),223,191.86,42784.78,2026-08-31,Pronóstico sintético
+2026-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),295,192.22,56704.90,2026-08-31,Pronóstico sintético
+2026-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),153,191.13,29242.89,2026-08-31,Pronóstico sintético
+2026-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),126,184.84,23289.84,2026-08-31,Pronóstico sintético
+2026-12-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),124,189.70,23522.80,2026-08-31,Pronóstico sintético
+2026-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),219,83.71,18332.49,2026-08-31,Pronóstico sintético
+2026-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),296,81.62,24159.52,2026-08-31,Pronóstico sintético
+2026-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),181,82.87,14999.47,2026-08-31,Pronóstico sintético
+2026-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),133,82.36,10953.88,2026-08-31,Pronóstico sintético
+2026-12-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),179,81.32,14556.28,2026-08-31,Pronóstico sintético
+2026-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),182,114.59,20855.38,2026-08-31,Pronóstico sintético
+2026-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),233,111.25,25921.25,2026-08-31,Pronóstico sintético
+2026-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),156,113.47,17701.32,2026-08-31,Pronóstico sintético
+2026-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),104,110.49,11490.96,2026-08-31,Pronóstico sintético
+2026-12-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),155,109.48,16969.40,2026-08-31,Pronóstico sintético
+2026-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),97,175.61,17034.17,2026-08-31,Pronóstico sintético
+2026-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),125,174.66,21832.50,2026-08-31,Pronóstico sintético
+2026-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),77,171.40,13197.80,2026-08-31,Pronóstico sintético
+2026-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),62,172.74,10709.88,2026-08-31,Pronóstico sintético
+2026-12-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),87,170.68,14849.16,2026-08-31,Pronóstico sintético
+2026-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),117,225.48,26381.16,2026-08-31,Pronóstico sintético
+2026-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),177,228.55,40453.35,2026-08-31,Pronóstico sintético
+2026-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),94,224.64,21116.16,2026-08-31,Pronóstico sintético
+2026-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),71,219.63,15593.73,2026-08-31,Pronóstico sintético
+2026-12-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),87,220.43,19177.41,2026-08-31,Pronóstico sintético
+2026-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),110,372.71,40998.10,2026-08-31,Pronóstico sintético
+2026-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),118,365.17,43090.06,2026-08-31,Pronóstico sintético
+2026-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),79,369.53,29192.87,2026-08-31,Pronóstico sintético
+2026-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),66,349.88,23092.08,2026-08-31,Pronóstico sintético
+2026-12-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),92,358.29,32962.68,2026-08-31,Pronóstico sintético
+2026-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),104,277.37,28846.48,2026-08-31,Pronóstico sintético
+2026-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),175,269.45,47153.75,2026-08-31,Pronóstico sintético
+2026-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),81,272.54,22075.74,2026-08-31,Pronóstico sintético
+2026-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),66,264.07,17428.62,2026-08-31,Pronóstico sintético
+2026-12-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),94,262.78,24701.32,2026-08-31,Pronóstico sintético
+2026-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),122,130.50,15921.00,2026-08-31,Pronóstico sintético
+2026-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),142,126.60,17977.20,2026-08-31,Pronóstico sintético
+2026-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),86,128.42,11044.12,2026-08-31,Pronóstico sintético
+2026-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),69,124.06,8560.14,2026-08-31,Pronóstico sintético
+2026-12-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),97,125.14,12138.58,2026-08-31,Pronóstico sintético
+2026-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),98,97.66,9570.68,2026-08-31,Pronóstico sintético
+2026-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),121,97.89,11844.69,2026-08-31,Pronóstico sintético
+2026-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),86,98.80,8496.80,2026-08-31,Pronóstico sintético
+2026-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),71,94.78,6729.38,2026-08-31,Pronóstico sintético
+2026-12-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),86,94.91,8162.26,2026-08-31,Pronóstico sintético
+2026-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),80,426.84,34147.20,2026-08-31,Pronóstico sintético
+2026-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),99,405.98,40192.02,2026-08-31,Pronóstico sintético
+2026-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),78,415.34,32396.52,2026-08-31,Pronóstico sintético
+2026-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),61,407.03,24828.83,2026-08-31,Pronóstico sintético
+2026-12-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),71,408.15,28978.65,2026-08-31,Pronóstico sintético
+2026-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),94,327.22,30758.68,2026-08-31,Pronóstico sintético
+2026-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),128,315.07,40328.96,2026-08-31,Pronóstico sintético
+2026-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),74,309.19,22880.06,2026-08-31,Pronóstico sintético
+2026-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),54,310.25,16753.50,2026-08-31,Pronóstico sintético
+2026-12-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),81,306.37,24815.97,2026-08-31,Pronóstico sintético
+2026-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),81,456.77,36998.37,2026-08-31,Pronóstico sintético
+2026-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),106,435.54,46167.24,2026-08-31,Pronóstico sintético
+2026-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),72,449.13,32337.36,2026-08-31,Pronóstico sintético
+2026-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),55,436.74,24020.70,2026-08-31,Pronóstico sintético
+2026-12-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),68,434.28,29531.04,2026-08-31,Pronóstico sintético
+2026-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),87,265.97,23139.39,2026-08-31,Pronóstico sintético
+2026-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),119,260.74,31028.06,2026-08-31,Pronóstico sintético
+2026-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),77,259.61,19989.97,2026-08-31,Pronóstico sintético
+2026-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),59,248.30,14649.70,2026-08-31,Pronóstico sintético
+2026-12-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),74,254.45,18829.30,2026-08-31,Pronóstico sintético
+2026-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),76,197.35,14998.60,2026-08-31,Pronóstico sintético
+2026-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),111,192.27,21341.97,2026-08-31,Pronóstico sintético
+2026-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),69,190.04,13112.76,2026-08-31,Pronóstico sintético
+2026-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),56,182.35,10211.60,2026-08-31,Pronóstico sintético
+2026-12-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),73,191.87,14006.51,2026-08-31,Pronóstico sintético
+2026-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),72,342.98,24694.56,2026-08-31,Pronóstico sintético
+2026-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),98,342.86,33600.28,2026-08-31,Pronóstico sintético
+2026-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),54,340.06,18363.24,2026-08-31,Pronóstico sintético
+2026-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),46,337.46,15523.16,2026-08-31,Pronóstico sintético
+2026-12-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),61,331.82,20241.02,2026-08-31,Pronóstico sintético
+2026-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,Gradient Boosting (recursivo),220,496.92,109322.40,2026-08-31,Pronóstico sintético
+2026-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,Gradient Boosting (recursivo),333,474.20,157908.60,2026-08-31,Pronóstico sintético
+2026-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,Gradient Boosting (recursivo),178,485.87,86484.86,2026-08-31,Pronóstico sintético
+2026-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,Gradient Boosting (recursivo),143,479.28,68537.04,2026-08-31,Pronóstico sintético
+2026-12-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,Gradient Boosting (recursivo),170,474.56,80675.20,2026-08-31,Pronóstico sintético
+2026-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,Gradient Boosting (recursivo),174,578.12,100592.88,2026-08-31,Pronóstico sintético
+2026-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,Gradient Boosting (recursivo),237,560.63,132869.31,2026-08-31,Pronóstico sintético
+2026-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,Gradient Boosting (recursivo),155,569.05,88202.75,2026-08-31,Pronóstico sintético
+2026-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,Gradient Boosting (recursivo),118,552.73,65222.14,2026-08-31,Pronóstico sintético
+2026-12-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,Gradient Boosting (recursivo),152,554.38,84265.76,2026-08-31,Pronóstico sintético
+2026-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,Gradient Boosting (recursivo),215,399.90,85978.50,2026-08-31,Pronóstico sintético
+2026-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,Gradient Boosting (recursivo),333,389.67,129760.11,2026-08-31,Pronóstico sintético
+2026-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,Gradient Boosting (recursivo),177,394.57,69838.89,2026-08-31,Pronóstico sintético
+2026-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,Gradient Boosting (recursivo),146,386.76,56466.96,2026-08-31,Pronóstico sintético
+2026-12-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,Gradient Boosting (recursivo),205,378.57,77606.85,2026-08-31,Pronóstico sintético
+2027-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),885,191.34,169335.90,2026-08-31,Pronóstico sintético
+2027-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),978,187.10,182983.80,2026-08-31,Pronóstico sintético
+2027-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),727,188.59,137104.93,2026-08-31,Pronóstico sintético
+2027-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),498,184.58,91920.84,2026-08-31,Pronóstico sintético
+2027-01-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),508,183.63,93284.04,2026-08-31,Pronóstico sintético
+2027-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),861,229.25,197384.25,2026-08-31,Pronóstico sintético
+2027-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),981,223.18,218939.58,2026-08-31,Pronóstico sintético
+2027-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),554,223.90,124040.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),482,219.22,105664.04,2026-08-31,Pronóstico sintético
+2027-01-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),402,218.42,87804.84,2026-08-31,Pronóstico sintético
+2027-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),649,157.67,102327.83,2026-08-31,Pronóstico sintético
+2027-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),840,153.54,128973.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),421,159.54,67166.34,2026-08-31,Pronóstico sintético
+2027-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),401,151.83,60883.83,2026-08-31,Pronóstico sintético
+2027-01-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),386,151.70,58556.20,2026-08-31,Pronóstico sintético
+2027-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),380,215.34,81829.20,2026-08-31,Pronóstico sintético
+2027-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),434,208.68,90567.12,2026-08-31,Pronóstico sintético
+2027-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),190,208.63,39639.70,2026-08-31,Pronóstico sintético
+2027-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),233,205.96,47988.68,2026-08-31,Pronóstico sintético
+2027-01-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),164,196.06,32153.84,2026-08-31,Pronóstico sintético
+2027-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),309,139.10,42981.90,2026-08-31,Pronóstico sintético
+2027-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),325,133.16,43277.00,2026-08-31,Pronóstico sintético
+2027-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),187,134.92,25230.04,2026-08-31,Pronóstico sintético
+2027-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),165,133.68,22057.20,2026-08-31,Pronóstico sintético
+2027-01-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),156,133.41,20811.96,2026-08-31,Pronóstico sintético
+2027-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),277,175.95,48738.15,2026-08-31,Pronóstico sintético
+2027-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),327,178.88,58493.76,2026-08-31,Pronóstico sintético
+2027-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),157,176.77,27752.89,2026-08-31,Pronóstico sintético
+2027-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),139,176.89,24587.71,2026-08-31,Pronóstico sintético
+2027-01-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),144,170.91,24611.04,2026-08-31,Pronóstico sintético
+2027-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),254,254.71,64696.34,2026-08-31,Pronóstico sintético
+2027-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),278,249.20,69277.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),165,247.11,40773.15,2026-08-31,Pronóstico sintético
+2027-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),126,246.66,31079.16,2026-08-31,Pronóstico sintético
+2027-01-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),130,242.11,31474.30,2026-08-31,Pronóstico sintético
+2027-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),242,144.79,35039.18,2026-08-31,Pronóstico sintético
+2027-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),290,141.35,40991.50,2026-08-31,Pronóstico sintético
+2027-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),154,139.61,21499.94,2026-08-31,Pronóstico sintético
+2027-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),119,139.59,16611.21,2026-08-31,Pronóstico sintético
+2027-01-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),129,141.95,18311.55,2026-08-31,Pronóstico sintético
+2027-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),203,192.48,39073.44,2026-08-31,Pronóstico sintético
+2027-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),264,192.85,50912.40,2026-08-31,Pronóstico sintético
+2027-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),146,191.76,27996.96,2026-08-31,Pronóstico sintético
+2027-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),130,185.44,24107.20,2026-08-31,Pronóstico sintético
+2027-01-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),114,190.32,21696.48,2026-08-31,Pronóstico sintético
+2027-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),217,83.98,18223.66,2026-08-31,Pronóstico sintético
+2027-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),261,81.89,21373.29,2026-08-31,Pronóstico sintético
+2027-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),178,83.14,14798.92,2026-08-31,Pronóstico sintético
+2027-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),138,82.63,11402.94,2026-08-31,Pronóstico sintético
+2027-01-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),179,81.59,14604.61,2026-08-31,Pronóstico sintético
+2027-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),194,114.97,22304.18,2026-08-31,Pronóstico sintético
+2027-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),244,111.61,27232.84,2026-08-31,Pronóstico sintético
+2027-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),164,113.84,18669.76,2026-08-31,Pronóstico sintético
+2027-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),108,110.85,11971.80,2026-08-31,Pronóstico sintético
+2027-01-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),150,109.84,16476.00,2026-08-31,Pronóstico sintético
+2027-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),96,176.19,16914.24,2026-08-31,Pronóstico sintético
+2027-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),118,175.23,20677.14,2026-08-31,Pronóstico sintético
+2027-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),77,171.96,13240.92,2026-08-31,Pronóstico sintético
+2027-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),72,173.30,12477.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),89,171.24,15240.36,2026-08-31,Pronóstico sintético
+2027-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),112,226.22,25336.64,2026-08-31,Pronóstico sintético
+2027-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),162,229.30,37146.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),100,225.38,22538.00,2026-08-31,Pronóstico sintético
+2027-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),75,220.35,16526.25,2026-08-31,Pronóstico sintético
+2027-01-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),90,221.15,19903.50,2026-08-31,Pronóstico sintético
+2027-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),107,373.93,40010.51,2026-08-31,Pronóstico sintético
+2027-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),121,366.36,44329.56,2026-08-31,Pronóstico sintético
+2027-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),82,370.74,30400.68,2026-08-31,Pronóstico sintético
+2027-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),62,351.02,21763.24,2026-08-31,Pronóstico sintético
+2027-01-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),89,359.46,31991.94,2026-08-31,Pronóstico sintético
+2027-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),96,278.28,26714.88,2026-08-31,Pronóstico sintético
+2027-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),170,270.33,45956.10,2026-08-31,Pronóstico sintético
+2027-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),96,273.43,26249.28,2026-08-31,Pronóstico sintético
+2027-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),73,264.93,19339.89,2026-08-31,Pronóstico sintético
+2027-01-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),80,263.64,21091.20,2026-08-31,Pronóstico sintético
+2027-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),115,130.92,15055.80,2026-08-31,Pronóstico sintético
+2027-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),143,127.01,18162.43,2026-08-31,Pronóstico sintético
+2027-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),95,128.84,12239.80,2026-08-31,Pronóstico sintético
+2027-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),71,124.47,8837.37,2026-08-31,Pronóstico sintético
+2027-01-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),99,125.55,12429.45,2026-08-31,Pronóstico sintético
+2027-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),99,97.98,9700.02,2026-08-31,Pronóstico sintético
+2027-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),137,98.21,13454.77,2026-08-31,Pronóstico sintético
+2027-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),89,99.12,8821.68,2026-08-31,Pronóstico sintético
+2027-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),68,95.09,6466.12,2026-08-31,Pronóstico sintético
+2027-01-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),83,95.23,7904.09,2026-08-31,Pronóstico sintético
+2027-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),84,428.23,35971.32,2026-08-31,Pronóstico sintético
+2027-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),106,407.31,43174.86,2026-08-31,Pronóstico sintético
+2027-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),82,416.70,34169.40,2026-08-31,Pronóstico sintético
+2027-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),62,408.37,25318.94,2026-08-31,Pronóstico sintético
+2027-01-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),70,409.48,28663.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),102,328.29,33485.58,2026-08-31,Pronóstico sintético
+2027-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),125,316.10,39512.50,2026-08-31,Pronóstico sintético
+2027-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),73,310.20,22644.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),57,311.26,17741.82,2026-08-31,Pronóstico sintético
+2027-01-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),81,307.38,24897.78,2026-08-31,Pronóstico sintético
+2027-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),82,458.26,37577.32,2026-08-31,Pronóstico sintético
+2027-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),103,436.97,45007.91,2026-08-31,Pronóstico sintético
+2027-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),74,450.60,33344.40,2026-08-31,Pronóstico sintético
+2027-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),53,438.17,23223.01,2026-08-31,Pronóstico sintético
+2027-01-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),72,435.70,31370.40,2026-08-31,Pronóstico sintético
+2027-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),94,266.84,25082.96,2026-08-31,Pronóstico sintético
+2027-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),121,261.59,31652.39,2026-08-31,Pronóstico sintético
+2027-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),73,260.46,19013.58,2026-08-31,Pronóstico sintético
+2027-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),62,249.12,15445.44,2026-08-31,Pronóstico sintético
+2027-01-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),79,255.28,20167.12,2026-08-31,Pronóstico sintético
+2027-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),75,197.99,14849.25,2026-08-31,Pronóstico sintético
+2027-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),105,192.90,20254.50,2026-08-31,Pronóstico sintético
+2027-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),64,190.66,12202.24,2026-08-31,Pronóstico sintético
+2027-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),60,182.95,10977.00,2026-08-31,Pronóstico sintético
+2027-01-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),67,192.50,12897.50,2026-08-31,Pronóstico sintético
+2027-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),72,344.11,24775.92,2026-08-31,Pronóstico sintético
+2027-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),97,343.98,33366.06,2026-08-31,Pronóstico sintético
+2027-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),58,341.17,19787.86,2026-08-31,Pronóstico sintético
+2027-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),47,338.56,15912.32,2026-08-31,Pronóstico sintético
+2027-01-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),57,332.91,18975.87,2026-08-31,Pronóstico sintético
+2027-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,Gradient Boosting (recursivo),220,498.55,109681.00,2026-08-31,Pronóstico sintético
+2027-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,Gradient Boosting (recursivo),282,475.75,134161.50,2026-08-31,Pronóstico sintético
+2027-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,Gradient Boosting (recursivo),172,487.46,83843.12,2026-08-31,Pronóstico sintético
+2027-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,Gradient Boosting (recursivo),136,480.85,65395.60,2026-08-31,Pronóstico sintético
+2027-01-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,Gradient Boosting (recursivo),170,476.11,80938.70,2026-08-31,Pronóstico sintético
+2027-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,Gradient Boosting (recursivo),159,580.02,92223.18,2026-08-31,Pronóstico sintético
+2027-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,Gradient Boosting (recursivo),239,562.47,134430.33,2026-08-31,Pronóstico sintético
+2027-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,Gradient Boosting (recursivo),157,570.91,89632.87,2026-08-31,Pronóstico sintético
+2027-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,Gradient Boosting (recursivo),119,554.54,65990.26,2026-08-31,Pronóstico sintético
+2027-01-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,Gradient Boosting (recursivo),154,556.19,85653.26,2026-08-31,Pronóstico sintético
+2027-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,Gradient Boosting (recursivo),220,401.21,88266.20,2026-08-31,Pronóstico sintético
+2027-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,Gradient Boosting (recursivo),279,390.95,109075.05,2026-08-31,Pronóstico sintético
+2027-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,Gradient Boosting (recursivo),178,395.86,70463.08,2026-08-31,Pronóstico sintético
+2027-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,Gradient Boosting (recursivo),147,388.03,57040.41,2026-08-31,Pronóstico sintético
+2027-01-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,Gradient Boosting (recursivo),190,379.81,72163.90,2026-08-31,Pronóstico sintético
+2027-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),836,191.97,160486.92,2026-08-31,Pronóstico sintético
+2027-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),859,187.71,161242.89,2026-08-31,Pronóstico sintético
+2027-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),581,189.20,109925.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),482,185.19,89261.58,2026-08-31,Pronóstico sintético
+2027-02-01,MED001,Antigripal Día,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),385,184.23,70928.55,2026-08-31,Pronóstico sintético
+2027-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),718,230.00,165140.00,2026-08-31,Pronóstico sintético
+2027-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),877,223.91,196369.07,2026-08-31,Pronóstico sintético
+2027-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),539,224.63,121075.57,2026-08-31,Pronóstico sintético
+2027-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),404,219.94,88855.76,2026-08-31,Pronóstico sintético
+2027-02-01,MED002,Antigripal Noche,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),279,219.13,61137.27,2026-08-31,Pronóstico sintético
+2027-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Norte,Gradient Boosting (recursivo),618,158.18,97755.24,2026-08-31,Pronóstico sintético
+2027-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Centro,Gradient Boosting (recursivo),778,154.05,119850.90,2026-08-31,Pronóstico sintético
+2027-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Occidente,Gradient Boosting (recursivo),426,160.06,68185.56,2026-08-31,Pronóstico sintético
+2027-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Bajío,Gradient Boosting (recursivo),312,152.33,47526.96,2026-08-31,Pronóstico sintético
+2027-02-01,MED003,Tabletas para resfriado,Antigripales,Antigripales,Sur-Sureste,Gradient Boosting (recursivo),299,152.20,45507.80,2026-08-31,Pronóstico sintético
+2027-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),323,216.04,69780.92,2026-08-31,Pronóstico sintético
+2027-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),394,209.36,82487.84,2026-08-31,Pronóstico sintético
+2027-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),181,209.32,37886.92,2026-08-31,Pronóstico sintético
+2027-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),157,206.64,32442.48,2026-08-31,Pronóstico sintético
+2027-02-01,MED004,Jarabe para la tos,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),146,196.70,28718.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),277,139.56,38658.12,2026-08-31,Pronóstico sintético
+2027-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),283,133.59,37805.97,2026-08-31,Pronóstico sintético
+2027-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),156,135.37,21117.72,2026-08-31,Pronóstico sintético
+2027-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),145,134.11,19445.95,2026-08-31,Pronóstico sintético
+2027-02-01,MED005,Pastillas para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),123,133.85,16463.55,2026-08-31,Pronóstico sintético
+2027-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Norte,Gradient Boosting (recursivo),235,176.53,41484.55,2026-08-31,Pronóstico sintético
+2027-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Centro,Gradient Boosting (recursivo),292,179.46,52402.32,2026-08-31,Pronóstico sintético
+2027-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Occidente,Gradient Boosting (recursivo),122,177.34,21635.48,2026-08-31,Pronóstico sintético
+2027-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Bajío,Gradient Boosting (recursivo),121,177.47,21473.87,2026-08-31,Pronóstico sintético
+2027-02-01,MED006,Solución para garganta,Tos y garganta,Tos y garganta,Sur-Sureste,Gradient Boosting (recursivo),106,171.47,18175.82,2026-08-31,Pronóstico sintético
+2027-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),221,255.55,56476.55,2026-08-31,Pronóstico sintético
+2027-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),244,250.01,61002.44,2026-08-31,Pronóstico sintético
+2027-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),114,247.92,28262.88,2026-08-31,Pronóstico sintético
+2027-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),104,247.47,25736.88,2026-08-31,Pronóstico sintético
+2027-02-01,MED007,Spray nasal,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),121,242.90,29390.90,2026-08-31,Pronóstico sintético
+2027-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),212,145.26,30795.12,2026-08-31,Pronóstico sintético
+2027-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),228,141.81,32332.68,2026-08-31,Pronóstico sintético
+2027-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),137,140.06,19188.22,2026-08-31,Pronóstico sintético
+2027-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),112,140.05,15685.60,2026-08-31,Pronóstico sintético
+2027-02-01,MED008,Solución salina,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),96,142.42,13672.32,2026-08-31,Pronóstico sintético
+2027-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Norte,Gradient Boosting (recursivo),179,193.11,34566.69,2026-08-31,Pronóstico sintético
+2027-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Centro,Gradient Boosting (recursivo),251,193.49,48565.99,2026-08-31,Pronóstico sintético
+2027-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Occidente,Gradient Boosting (recursivo),142,192.38,27317.96,2026-08-31,Pronóstico sintético
+2027-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Bajío,Gradient Boosting (recursivo),106,186.05,19721.30,2026-08-31,Pronóstico sintético
+2027-02-01,MED009,Descongestionante,Descongestionantes,Descongestionantes,Sur-Sureste,Gradient Boosting (recursivo),103,190.94,19666.82,2026-08-31,Pronóstico sintético
+2027-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),199,84.26,16767.74,2026-08-31,Pronóstico sintético
+2027-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),260,82.15,21359.00,2026-08-31,Pronóstico sintético
+2027-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),165,83.42,13764.30,2026-08-31,Pronóstico sintético
+2027-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),125,82.90,10362.50,2026-08-31,Pronóstico sintético
+2027-02-01,MED010,Paracetamol,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),162,81.86,13261.32,2026-08-31,Pronóstico sintético
+2027-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),169,115.34,19492.46,2026-08-31,Pronóstico sintético
+2027-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),231,111.98,25867.38,2026-08-31,Pronóstico sintético
+2027-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),132,114.21,15075.72,2026-08-31,Pronóstico sintético
+2027-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),105,111.22,11678.10,2026-08-31,Pronóstico sintético
+2027-02-01,MED011,Ibuprofeno,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),137,110.20,15097.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Norte,Gradient Boosting (recursivo),90,176.76,15908.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Centro,Gradient Boosting (recursivo),124,175.80,21799.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Occidente,Gradient Boosting (recursivo),75,172.53,12939.75,2026-08-31,Pronóstico sintético
+2027-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Bajío,Gradient Boosting (recursivo),56,173.87,9736.72,2026-08-31,Pronóstico sintético
+2027-02-01,MED012,Analgésico en gel,Analgésicos,Analgésicos,Sur-Sureste,Gradient Boosting (recursivo),91,171.80,15633.80,2026-08-31,Pronóstico sintético
+2027-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),103,226.96,23376.88,2026-08-31,Pronóstico sintético
+2027-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),139,230.05,31976.95,2026-08-31,Pronóstico sintético
+2027-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),92,226.11,20802.12,2026-08-31,Pronóstico sintético
+2027-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),72,221.07,15917.04,2026-08-31,Pronóstico sintético
+2027-02-01,MED013,Vitamina C,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),80,221.88,17750.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),101,375.16,37891.16,2026-08-31,Pronóstico sintético
+2027-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),115,367.56,42269.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),72,371.96,26781.12,2026-08-31,Pronóstico sintético
+2027-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),58,352.17,20425.86,2026-08-31,Pronóstico sintético
+2027-02-01,MED014,Multivitamínico,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),84,360.64,30293.76,2026-08-31,Pronóstico sintético
+2027-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Norte,Gradient Boosting (recursivo),84,279.19,23451.96,2026-08-31,Pronóstico sintético
+2027-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Centro,Gradient Boosting (recursivo),147,271.21,39867.87,2026-08-31,Pronóstico sintético
+2027-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Occidente,Gradient Boosting (recursivo),75,274.32,20574.00,2026-08-31,Pronóstico sintético
+2027-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Bajío,Gradient Boosting (recursivo),68,265.80,18074.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED015,Suplemento de zinc,Vitaminas y suplementos,Vitaminas y suplementos,Sur-Sureste,Gradient Boosting (recursivo),77,264.50,20366.50,2026-08-31,Pronóstico sintético
+2027-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),109,131.35,14317.15,2026-08-31,Pronóstico sintético
+2027-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),135,127.43,17203.05,2026-08-31,Pronóstico sintético
+2027-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),90,129.27,11634.30,2026-08-31,Pronóstico sintético
+2027-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),65,124.88,8117.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED016,Antiácido,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),90,125.96,11336.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),86,98.30,8453.80,2026-08-31,Pronóstico sintético
+2027-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),111,98.53,10936.83,2026-08-31,Pronóstico sintético
+2027-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),84,99.44,8352.96,2026-08-31,Pronóstico sintético
+2027-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),69,95.40,6582.60,2026-08-31,Pronóstico sintético
+2027-02-01,MED017,Sales de rehidratación,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),79,95.54,7547.66,2026-08-31,Pronóstico sintético
+2027-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Norte,Gradient Boosting (recursivo),76,429.63,32651.88,2026-08-31,Pronóstico sintético
+2027-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Centro,Gradient Boosting (recursivo),105,408.64,42907.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Occidente,Gradient Boosting (recursivo),71,418.07,29682.97,2026-08-31,Pronóstico sintético
+2027-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Bajío,Gradient Boosting (recursivo),59,409.70,24172.30,2026-08-31,Pronóstico sintético
+2027-02-01,MED018,Probióticos,Gastrointestinales,Gastrointestinales,Sur-Sureste,Gradient Boosting (recursivo),67,410.82,27524.94,2026-08-31,Pronóstico sintético
+2027-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),91,329.36,29971.76,2026-08-31,Pronóstico sintético
+2027-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),123,317.14,39008.22,2026-08-31,Pronóstico sintético
+2027-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),66,311.21,20539.86,2026-08-31,Pronóstico sintético
+2027-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),61,312.28,19049.08,2026-08-31,Pronóstico sintético
+2027-02-01,MED019,Antibiótico A,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),80,308.38,24670.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Norte,Gradient Boosting (recursivo),73,459.76,33562.48,2026-08-31,Pronóstico sintético
+2027-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Centro,Gradient Boosting (recursivo),102,438.40,44716.80,2026-08-31,Pronóstico sintético
+2027-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Occidente,Gradient Boosting (recursivo),70,452.07,31644.90,2026-08-31,Pronóstico sintético
+2027-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Bajío,Gradient Boosting (recursivo),49,439.60,21540.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED020,Antibiótico B,Antibióticos,Antibióticos,Sur-Sureste,Gradient Boosting (recursivo),60,437.12,26227.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),97,267.71,25967.87,2026-08-31,Pronóstico sintético
+2027-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),106,262.45,27819.70,2026-08-31,Pronóstico sintético
+2027-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),74,261.31,19336.94,2026-08-31,Pronóstico sintético
+2027-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),52,249.93,12996.36,2026-08-31,Pronóstico sintético
+2027-02-01,MED021,Crema dermatológica,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),69,256.12,17672.28,2026-08-31,Pronóstico sintético
+2027-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),69,198.64,13706.16,2026-08-31,Pronóstico sintético
+2027-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),99,193.53,19159.47,2026-08-31,Pronóstico sintético
+2027-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),57,191.28,10902.96,2026-08-31,Pronóstico sintético
+2027-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),49,183.55,8993.95,2026-08-31,Pronóstico sintético
+2027-02-01,MED022,Protector cutáneo,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),68,193.13,13132.84,2026-08-31,Pronóstico sintético
+2027-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Norte,Gradient Boosting (recursivo),69,345.23,23820.87,2026-08-31,Pronóstico sintético
+2027-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Centro,Gradient Boosting (recursivo),89,345.11,30714.79,2026-08-31,Pronóstico sintético
+2027-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Occidente,Gradient Boosting (recursivo),55,342.29,18825.95,2026-08-31,Pronóstico sintético
+2027-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Bajío,Gradient Boosting (recursivo),48,339.67,16304.16,2026-08-31,Pronóstico sintético
+2027-02-01,MED023,Tratamiento tópico,Dermatológicos,Dermatológicos,Sur-Sureste,Gradient Boosting (recursivo),58,334.00,19372.00,2026-08-31,Pronóstico sintético
+2027-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Norte,Gradient Boosting (recursivo),203,500.18,101536.54,2026-08-31,Pronóstico sintético
+2027-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Centro,Gradient Boosting (recursivo),267,477.31,127441.77,2026-08-31,Pronóstico sintético
+2027-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Occidente,Gradient Boosting (recursivo),166,489.05,81182.30,2026-08-31,Pronóstico sintético
+2027-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Bajío,Gradient Boosting (recursivo),145,482.43,69952.35,2026-08-31,Pronóstico sintético
+2027-02-01,MED024,Medicamento cardiovascular,Medicamentos crónicos,Cardiovascular,Sur-Sureste,Gradient Boosting (recursivo),161,477.67,76904.87,2026-08-31,Pronóstico sintético
+2027-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Norte,Gradient Boosting (recursivo),172,581.92,100090.24,2026-08-31,Pronóstico sintético
+2027-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Centro,Gradient Boosting (recursivo),227,564.31,128098.37,2026-08-31,Pronóstico sintético
+2027-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Occidente,Gradient Boosting (recursivo),144,572.78,82480.32,2026-08-31,Pronóstico sintético
+2027-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Bajío,Gradient Boosting (recursivo),112,556.36,62312.32,2026-08-31,Pronóstico sintético
+2027-02-01,MED025,Medicamento para diabetes,Medicamentos crónicos,Diabetes,Sur-Sureste,Gradient Boosting (recursivo),145,558.01,80911.45,2026-08-31,Pronóstico sintético
+2027-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Norte,Gradient Boosting (recursivo),203,402.52,81711.56,2026-08-31,Pronóstico sintético
+2027-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Centro,Gradient Boosting (recursivo),259,392.23,101587.57,2026-08-31,Pronóstico sintético
+2027-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Occidente,Gradient Boosting (recursivo),165,397.16,65531.40,2026-08-31,Pronóstico sintético
+2027-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Bajío,Gradient Boosting (recursivo),144,389.30,56059.20,2026-08-31,Pronóstico sintético
+2027-02-01,MED026,Medicamento para tiroides,Medicamentos crónicos,Tiroides,Sur-Sureste,Gradient Boosting (recursivo),167,381.05,63635.35,2026-08-31,Pronóstico sintético
